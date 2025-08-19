@@ -1,0 +1,191 @@
+.StartJoinLyca_container__CLWrO {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 30.68rem;
+    background-color: #21254f
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_container__CLWrO {
+        min-height:21.875rem;
+        padding: 30px 15px
+    }
+}
+
+.StartJoinLyca_mainContent__k_RPM {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column
+}
+
+.StartJoinLyca_mainContent__k_RPM .StartJoinLyca_subConteiner__8TQrn {
+    display: flex;
+    justify-content: center;
+    gap: 57px
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_mainContent__k_RPM .StartJoinLyca_subConteiner__8TQrn {
+        gap:15px
+    }
+}
+
+.StartJoinLyca_mainContent__k_RPM .StartJoinLyca_itemConainer__rqWvy {
+    cursor: pointer;
+    padding-left: 0
+}
+
+.StartJoinLyca_mainContent__k_RPM .StartJoinLyca_itemConainer__rqWvy img:hover {
+    transform: scale(1)
+}
+
+.StartJoinLyca_topHeader__sxMDK {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center
+}
+
+.StartJoinLyca_topHeader__sxMDK,.StartJoinLyca_topHeader__sxMDK h1,.StartJoinLyca_topHeader__sxMDK h2 {
+    font-size: 3rem;
+    line-height: 3.48rem;
+    color: #fff;
+    margin-bottom: .25rem;
+    font-family: GTEestiLCDisplayBold
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_topHeader__sxMDK h1,.StartJoinLyca_topHeader__sxMDK h2 {
+        font-size:1.5rem;
+        line-height: 1.758rem;
+        color: #fff;
+        text-align: center
+    }
+}
+
+.StartJoinLyca_topHeader__sxMDK p {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #fff;
+    margin-bottom: 1.2rem;
+    margin-top: 0;
+    font-family: GTEestiLCDisplayRegular;
+    text-align: center
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_topHeader__sxMDK p {
+        font-size:14px
+    }
+}
+
+.StartJoinLyca_box__ip_qp {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 130px
+}
+
+.StartJoinLyca_box__ip_qp img {
+    height: 85px;
+    width: 85px
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_box__ip_qp {
+        width:auto
+    }
+
+    .StartJoinLyca_box__ip_qp img {
+        height: 67px;
+        width: 67px
+    }
+}
+
+.StartJoinLyca_box__ip_qp p {
+    width: inherit;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #667085;
+    margin-bottom: 1.2rem;
+    font-family: GTEestiLCDisplayLight;
+    color: #384c72;
+    line-height: .5
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_box__ip_qp p {
+        width:6.685rem;
+        display: flex;
+        align-items: center;
+        margin-bottom: 30px;
+        font-size: .875rem
+    }
+}
+
+.StartJoinLyca_box__ip_qp p:nth-child(odd) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 5.313rem;
+    height: 5.313rem;
+    padding: 10px;
+    margin: auto auto 16px;
+    background-color: #006ae0;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color .3s ease
+}
+
+.StartJoinLyca_box__ip_qp p:nth-child(odd):hover {
+    background-color: #fff
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_box__ip_qp p:nth-child(odd) {
+        width:4.188rem;
+        height: 4.188rem;
+        margin: auto
+    }
+}
+
+.StartJoinLyca_box__ip_qp p:nth-child(2n) {
+    line-height: normal;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #fff;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.StartJoinLyca_box__ip_qp p:nth-child(2n) a {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #fff;
+    font-family: GTEestiLCDisplayRegular;
+    text-decoration: none
+}
+
+@media only screen and (max-width: 768px) {
+    .StartJoinLyca_box__ip_qp p:nth-child(2n) a {
+        font-size:14px
+    }
+}
+
+.StartJoinLyca_boxIcon__CtvY0 {
+    margin-bottom: 10px
+}
+
+.StartJoinLyca_boxContent__NiYt1 {
+    font-size: .75rem;
+    font-family: GTEestiLCDisplayThin;
+    color: #384c72
+}

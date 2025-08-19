@@ -1,0 +1,1518 @@
+.PayBy_subHead__ym29b {
+    color: #878787;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 17px;
+    margin-bottom: 12px;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_radioButton__3I_5s {
+    width: 20px;
+    height: 20px
+}
+
+.PayBy_enterAddressText__CNmDy {
+    font-size: 1rem;
+    color: #2c68d8;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 18.56px;
+    margin-top: 8px;
+    cursor: pointer
+}
+
+.PayBy_savedCardErrorWrapper__obxyX {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background-color: #fbeeee;
+    height: 62px;
+    padding-left: 12px;
+    border-radius: 5px
+}
+
+.PayBy_savedCardErrorWrapper__obxyX div {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+.PayBy_priceFree__fIHRs {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    width: 46px;
+    height: 24px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #344054;
+    background-color: #a8f9d4
+}
+
+.PayBy_price2__sWgmd {
+    color: #667085
+}
+
+.PayBy_label1__rkA65,.PayBy_price2__sWgmd {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 16px
+}
+
+.PayBy_label1__rkA65 {
+    color: #344054
+}
+
+.PayBy_paypalInfoText__0oUrb {
+    word-break: break-all
+}
+
+.PayBy_label2__3An8H {
+    font-size: 1rem;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 16px;
+    color: #667085
+}
+
+.PayBy_autoTopupformContainer__7aHyy {
+    background-color: #fff;
+    padding: 0 68px 28px;
+    width: 680px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_autoTopupformContainer__7aHyy {
+        width:100%;
+        padding: 0 20px 10px
+    }
+}
+
+@media(max-width: 300px) {
+    .PayBy_autoTopupformContainer__7aHyy {
+        width:280px
+    }
+}
+
+.PayBy_autoTopupformContainer__7aHyy .PayBy_main_container__RPjQd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: -webkit-fill-available
+}
+
+.PayBy_autoTopupformContainer__7aHyy .PayBy_viewDetail__S_acI {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayBy_autoTopupformContainer__7aHyy .PayBy_checkBoxContainer__4un2R {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085
+}
+
+.PayBy_fullWidth__Ll2FN {
+    width: 100%
+}
+
+.PayBy_formContainer__JtwC3,.PayBy_formContainer_confirmed__oYGkt {
+    background-color: #fbfbfd;
+    padding: 32px 68px 28px;
+    width: 681px
+}
+
+.PayBy_formContainer_confirmed__oYGkt {
+    background-color: #fff
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_formContainer__JtwC3,.PayBy_formContainer_confirmed__oYGkt {
+        width:100%;
+        padding: 32px 20px 11px
+    }
+}
+
+@media(max-width: 350px) {
+    .PayBy_formContainer__JtwC3,.PayBy_formContainer_confirmed__oYGkt {
+        width:280px;
+        padding: 20px 25px 32px 21px
+    }
+}
+
+.PayBy_formContainer__JtwC3 [class*=MuiGrid-root],.PayBy_formContainer_confirmed__oYGkt [class*=MuiGrid-root] {
+    margin-top: 0
+}
+
+.PayBy_formContainer__JtwC3 [class*=payment_options],.PayBy_formContainer_confirmed__oYGkt [class*=payment_options] {
+    margin-top: 10px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_textHead__t6fd6,.PayBy_formContainer_confirmed__oYGkt .PayBy_textHead__t6fd6 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 17px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_textHead__t6fd6 img,.PayBy_formContainer_confirmed__oYGkt .PayBy_textHead__t6fd6 img {
+    cursor: pointer;
+    width: 20px;
+    height: 20px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_flex_row__kxbgX,.PayBy_formContainer_confirmed__oYGkt .PayBy_flex_row__kxbgX {
+    display: flex;
+    justify-content: space-between
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_textVerify__Eq4X0,.PayBy_formContainer_confirmed__oYGkt .PayBy_textVerify__Eq4X0 {
+    font-size: 14px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: right;
+    color: #667085
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_textVerify__Eq4X0 span,.PayBy_formContainer_confirmed__oYGkt .PayBy_textVerify__Eq4X0 span {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_btn_wrp__4kzok,.PayBy_formContainer_confirmed__oYGkt .PayBy_btn_wrp__4kzok {
+    justify-content: end
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_btn__rjGpt,.PayBy_formContainer_confirmed__oYGkt .PayBy_btn__rjGpt {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #2c68d8;
+    font-family: GTEestiLCDisplayRegular;
+    text-align: end;
+    padding-top: 0
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH {
+    padding: 1rem;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 50px;
+    background-color: #2c68d8;
+    color: #fff
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_paymentIcon__Kwp_h,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_paymentIcon__Kwp_h {
+    width: 34px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_label1__rkA65,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_label1__rkA65 {
+    color: #fff;
+    font-size: 1rem;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 16px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_text__U3L_B,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_text__U3L_B {
+    color: #fff;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: right;
+    min-width: 60%
+}
+
+@media(max-width: 576px) {
+    .PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr {
+        min-width:45%
+    }
+}
+
+@media(max-width: 420px) {
+    .PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr {
+        min-width:32.5%
+    }
+}
+
+@media(max-width: 360px) {
+    .PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr {
+        min-width:22.5%
+    }
+}
+
+@media(max-width: 270px) {
+    .PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH .PayBy_selected_currentbalance_container__Bs4mr {
+        min-width:45.5%
+    }
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH [class*=css-1figwys-MuiTypography-root],.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxHeader__lzMwH [class*=css-1figwys-MuiTypography-root] {
+    text-align: right;
+    line-height: 16px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s {
+    width: 100%;
+    border: 1px solid #dfe0f8;
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s .MuiFormControl-root,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s .MuiFormControl-root {
+    width: 100%;
+    margin: 0
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s .MuiOutlinedInput-notchedOutline,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s .MuiOutlinedInput-notchedOutline {
+    border: 0
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s input,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s input {
+    padding: 8px 15px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s .PayBy_cvv__eX6GZ,.PayBy_formContainer_confirmed__oYGkt .PayBy_wrapper___EZcs .PayBy_boxBody__oqQ7s .PayBy_cvv__eX6GZ {
+    font-size: .75rem;
+    line-height: .87rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMain__fZMEv,.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMain__fZMEv {
+    border: 1px solid #ed8103;
+    border-radius: 4px;
+    padding: 12px 12px 8px 16px;
+    margin-top: 10px;
+    background-color: #fff7f2;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMain__fZMEv .PayBy_payAuto___hhFU,.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMain__fZMEv .PayBy_payAuto___hhFU {
+    color: #344054;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMain__fZMEv .PayBy_method__gF_5j,.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMain__fZMEv .PayBy_method__gF_5j {
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.24px;
+    letter-spacing: 0
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMain__fZMEv [class*=MuiTypography-root],.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMain__fZMEv [class*=MuiTypography-root] {
+    line-height: 16.24px
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMainForPaypal__n5pyl,.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMainForPaypal__n5pyl {
+    border: 1px solid #eaeaea;
+    border-radius: 4px;
+    padding: 12px 34px 12px 16px;
+    background-color: #fffae2
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMainForPaypal__n5pyl .PayBy_payAuto___hhFU,.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMainForPaypal__n5pyl .PayBy_payAuto___hhFU {
+    color: #344054;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.PayBy_formContainer__JtwC3 .PayBy_autRenewMainForPaypal__n5pyl .PayBy_method__gF_5j,.PayBy_formContainer_confirmed__oYGkt .PayBy_autRenewMainForPaypal__n5pyl .PayBy_method__gF_5j {
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.24px;
+    letter-spacing: 0
+}
+
+.PayBy_labelStyle__L9taW {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_labelStyle__L9taW .PayBy_nestedSpan__59EHw {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayBy_paymentWrapper__X8_C5.PayBy_autorenewal__Km4cL .PayBy_dashboardCard__rOzxY {
+    padding: 0;
+    margin: 48px 0 12px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5.PayBy_autorenewal__Km4cL .PayBy_dashboardCard__rOzxY {
+        padding:0
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5.PayBy_autorenewal__Km4cL .PayBy_contentDashBoard__Wiqmi {
+    height: auto
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_header__pVuV8 button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_header__pVuV8 button {
+        right:0;
+        position: absolute;
+        right: 20px;
+        top: -35px;
+        z-index: 1
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_pointer__3vTcl {
+    cursor: pointer
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_plan_header__72SqQ {
+    width: 100%
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_plan_header__72SqQ .PayBy_heading__06zCh {
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 16px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_plan_header__72SqQ .PayBy_auto_top_up_heading__qx_mH {
+    margin: 42px 0 23px;
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_dashboardCard__rOzxY {
+    width: 100%;
+    padding: 80px 148px 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_dashboardCard__rOzxY {
+        padding:50px 68px 0
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_dashboardCard__rOzxY .PayBy_heading__06zCh {
+    font-size: 1.5rem;
+    line-height: 1.758rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_dashboardCard__rOzxY .PayBy_auto_top_up_heading__qx_mH {
+    margin: 42px 0 23px;
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_topup_center__hIdSC {
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_topup_center__hIdSC>div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_topup_center__hIdSC .PayBy_successText___Mg3e {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB {
+    padding: 10% 18% 0;
+    width: 100%;
+    color: #667085
+}
+
+@media(max-width: 300px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB {
+        padding:10% 18px 0
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB .PayBy_heading__06zCh {
+    font-family: GTEestiLCDisplayThin;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085;
+    margin-bottom: 18px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB .PayBy_section__yDrdJ {
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB .PayBy_section__yDrdJ .PayBy_row__Lm8xg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 14px 0
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB .PayBy_section__yDrdJ .PayBy_right_col__GZ_fW {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 125px;
+    justify-content: space-between
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB .PayBy_section2___jYvK {
+    margin-top: 12%;
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_auto_top_up_content__2C0BB .PayBy_section2___jYvK .PayBy_button__fIApU {
+    height: 50px;
+    background: #08dc7d;
+    border-radius: 4px;
+    box-shadow: none;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    margin-top: 16px;
+    text-transform: none;
+    margin-bottom: 60px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_saveThisCard__LOqZP {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    text-align: left;
+    color: #667085;
+    margin-bottom: 5px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC {
+    overflow-y: auto;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC {
+        padding:0
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC h3 {
+        margin-top:1rem
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_button__fIApU {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #f5f5f7;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_button__fIApU:disabled {
+    background: #ddd;
+    border: 1px solid #ddd;
+    color: #344054;
+    opacity: 1
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_button__fIApU {
+        color:#344054
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .MuiInputLabel-root,.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC #selectTextField,.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC #selectTextField .MuiGrid-item,.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC button+p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC button+p span {
+    font-size: .938rem;
+    line-height: 1.099rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium;
+    margin: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC button+p span {
+        font-size:.813rem;
+        line-height: .952rem;
+        color: #667085
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC button+p img {
+    margin-left: 5px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_recievEmailStyle__ilJL6 {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_recievEmailStyle__ilJL6 .PayBy_nestedSpan__59EHw {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_anchorStyle__Ch4RV {
+    color: #2c68d8;
+    cursor: pointer;
+    margin-left: 10px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_title__vtqNM {
+    font-size: 30px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-bottom: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_title__vtqNM {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_subTitle__spyn9 {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    margin-bottom: 40px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_saveCard___hUmh {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #667085
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_viewCard___4AO4 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_content__5C_OC .PayBy_viewCard___4AO4 {
+        font-size:17px
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi {
+    padding: 0 50px 30px;
+    height: 66vh;
+    overflow-y: auto
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi {
+        padding:0 20px 15px;
+        height: 550px
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi h3 {
+        margin-top:1rem
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_button__fIApU {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #08dc7d;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_button__fIApU:disabled {
+    background-color: #bec6d5;
+    color: #667085
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .MuiInputLabel-root,.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi #selectTextField,.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi #selectTextField .MuiGrid-item,.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi button+p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi button+p span {
+    font-size: .938rem;
+    line-height: 1.099rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium;
+    margin: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi button+p span {
+        font-size:.813rem;
+        line-height: .952rem;
+        color: #667085
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi button+p img {
+    margin-left: 5px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_recievEmailStyle__ilJL6 {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_recievEmailStyle__ilJL6 .PayBy_nestedSpan__59EHw {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_anchorStyle__Ch4RV {
+    color: #2c68d8;
+    cursor: pointer;
+    margin-left: 10px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_title__vtqNM {
+    font-size: 30px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-top: 40px;
+    margin-bottom: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_title__vtqNM {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_subTitle__spyn9 {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    margin-bottom: 40px
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_saveCard___hUmh {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #667085
+}
+
+.PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_viewCard___4AO4 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_paymentWrapper__X8_C5 .PayBy_contentDashBoard__Wiqmi .PayBy_viewCard___4AO4 {
+        font-size:17px
+    }
+}
+
+.PayBy_heading__06zCh p {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 8.3px
+}
+
+.PayBy_heading__06zCh p img:first-child {
+    margin-left: 10px
+}
+
+.PayBy_headingUpdateCard__J3hX4 p {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: GTEestiLCDisplayRegular;
+    margin-top: 19.5px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_headingUpdateCard__J3hX4 p {
+        margin-top:16px
+    }
+}
+
+.PayBy_headingUpdateCard__J3hX4 p img:first-child {
+    margin-left: 10px
+}
+
+.PayBy_banContactWrapper__DLnhN {
+    max-width: 680px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_header__pVuV8 button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_header__pVuV8 button {
+        right:0
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_pointer__3vTcl {
+    cursor: pointer
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_plan_header__72SqQ {
+    width: 100%;
+    margin: 10px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_plan_header__72SqQ .PayBy_auto_top_up_heading__qx_mH,.PayBy_banContactWrapper__DLnhN .PayBy_plan_header__72SqQ .PayBy_heading__06zCh {
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_plan_header__72SqQ .PayBy_auto_top_up_heading__qx_mH {
+    margin: 42px 0 23px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_topup_center__hIdSC {
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_topup_center__hIdSC>div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_topup_center__hIdSC .PayBy_successText___Mg3e {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB {
+    padding: 10% 18% 0;
+    width: 100%;
+    color: #667085
+}
+
+@media(max-width: 300px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB {
+        padding:10% 18px 0
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB .PayBy_heading__06zCh {
+    font-family: GTEestiLCDisplayThin;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085;
+    margin-bottom: 18px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB .PayBy_section__yDrdJ {
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB .PayBy_section__yDrdJ .PayBy_row__Lm8xg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 14px 0
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB .PayBy_section__yDrdJ .PayBy_right_col__GZ_fW {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 125px;
+    justify-content: space-between
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB .PayBy_section2___jYvK {
+    margin-top: 12%;
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_auto_top_up_content__2C0BB .PayBy_section2___jYvK .PayBy_button__fIApU {
+    height: 50px;
+    background: #08dc7d;
+    border-radius: 4px;
+    box-shadow: none;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    margin-top: 16px;
+    text-transform: none;
+    margin-bottom: 60px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC {
+    overflow-y: auto;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC {
+        padding:15px
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC h3 {
+        margin-top:1rem
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_button__fIApU {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #08dc7d;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%;
+    margin: 20px 0
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_button__fIApU:disabled {
+    background-color: #bec6d5;
+    color: #667085
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .MuiInputLabel-root,.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC #selectTextField,.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC #selectTextField .MuiGrid-item,.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC button+p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC button+p span {
+    font-size: .938rem;
+    line-height: 1.099rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium;
+    margin: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC button+p span {
+        font-size:.813rem;
+        line-height: .952rem;
+        color: #667085
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC button+p img {
+    margin-left: 5px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_recievEmailStyle__ilJL6 {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_recievEmailStyle__ilJL6 .PayBy_nestedSpan__59EHw {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_anchorStyle__Ch4RV {
+    color: #2c68d8;
+    cursor: pointer;
+    margin-left: 10px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_title__vtqNM {
+    font-size: 30px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-top: 40px;
+    margin-bottom: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_title__vtqNM {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_title1__NCqio {
+    font-size: 18px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-top: 43px;
+    margin-bottom: 23px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_title1__NCqio {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_line__OD7oX {
+    border-bottom: .5px solid #bec6d5;
+    width: 100%
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_idealFormWrapper__KisW1 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 225px;
+    overflow: auto;
+    border: 1px solid #dfe0f8;
+    border-radius: 4px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_idealFormWrapper__KisW1 .PayBy_list__s_kTf {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 19px;
+    background-color: #fafbff;
+    border-bottom: 1px solid #dfe0f8;
+    justify-content: space-between;
+    cursor: pointer
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_idealFormWrapper__KisW1 .PayBy_list__s_kTf p {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    text-align: left
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_idealFormWrapper__KisW1 .PayBy_selected__OkW6_ {
+    border: 1.5px solid #1996f3;
+    background-color: #e8f4fe
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_subTitle__spyn9 {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    margin-bottom: 40px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_saveCard___hUmh {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #667085
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_content__5C_OC .PayBy_viewCard___4AO4 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #2c68d8
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_formWrapper__be3Ym {
+    margin-top: 16px;
+    border-radius: 4px
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_formWrapper__be3Ym .PayBy_formTitle__mUo5u {
+    border-bottom: 1.5px solid #1996f3;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    background-color: #e8f4fe;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center
+}
+
+.PayBy_banContactWrapper__DLnhN .PayBy_formWrapper__be3Ym .PayBy_formTitle__mUo5u>span {
+    margin-left: 14px;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left
+}
+
+.PayBy_cvvWrapper__Xmigt {
+    position: relative
+}
+
+.PayBy_cvvWrapper__Xmigt .PayBy_bankTitle__q8jwt {
+    border: 1px solid #dfe0f8;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0;
+    text-align: left;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 16px;
+    border-radius: 0 0 4px 4px
+}
+
+.PayBy_cvvWrapper__Xmigt .MuiFormControl-root {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px
+}
+
+.PayBy_cvvWrapper__Xmigt .MuiIconButton-root {
+    position: absolute;
+    right: 30px;
+    top: 10px
+}
+
+.PayBy_cvvWrapper__Xmigt .MuiInputBase-root {
+    background-color: #fff
+}
+
+.PayBy_cvvWrapper__Xmigt .MuiInputBase-root:before {
+    display: none
+}
+
+.PayBy_currentbalance_container__Zb393 {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: right;
+    min-width: 30%
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_currentbalance_container__Zb393 {
+        min-width:inherit;
+        margin-left: auto;
+        margin-right: 10px
+    }
+}
+
+.PayBy_inSufficient_balance__VacBH {
+    color: #ef5051;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_inSufficient_balance__VacBH {
+        display:none
+    }
+}
+
+.PayBy_inSufficient_balance_mobile__nGzke {
+    color: #ef5051;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal;
+    display: none
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_inSufficient_balance_mobile__nGzke {
+        display:block
+    }
+}
+
+.PayBy_currentbalance_text__k39_r {
+    color: #344054
+}
+
+.PayBy_currentbalance_text__k39_r,.PayBy_currentbalance_text_disabled__GBeyT {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal
+}
+
+.PayBy_currentbalance_text_disabled__GBeyT {
+    color: #bec6d5
+}
+
+.PayBy_creditBalanceSelected__4E90S {
+    background-color: #2c68d8;
+    border-radius: 4px;
+    border: 0
+}
+
+.PayBy_creditBalanceSelected__4E90S .MuiGrid-item,.PayBy_creditBalanceSelected__4E90S p,.PayBy_creditBalanceSelected__4E90S span {
+    color: #fff
+}
+
+.PayBy_formLabels__CeRKT {
+    gap: 12px
+}
+
+.PayBy_credit_email__DMDf4 {
+    font-size: 12px;
+    color: #667085;
+    margin-bottom: 4px
+}
+
+.PayBy_credit_email_address__x5_kU {
+    font-size: 16px;
+    color: #344054
+}
+
+.PayBy_otherpay__3pwSw {
+    display: flex;
+    width: 100%;
+    justify-content: space-between
+}
+
+@media only screen and (max-width: 768px) {
+    .PayBy_otherpay__3pwSw {
+        flex-direction:column;
+        align-items: flex-start;
+        gap: 8px
+    }
+}
+
+.PayBy_title__vtqNM {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.PayBy_pageTitle__oZ_TL {
+    font-size: 16px;
+    color: #344054;
+    line-height: normal;
+    font-family: GTEestiLCDisplayBold
+}
+
+.PayBy_pageContent__O0_ce {
+    font-size: 14px;
+    color: #667085;
+    line-height: normal;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayBy_pageContent__O0_ce>p>strong {
+    font-size: 14px;
+    color: #344054;
+    line-height: normal;
+    font-family: GTEestiLCDisplayBold
+}
+
+.PayBy_updatecardDetails__BI_nk {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #f5f5f7;
+    font-size: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #38445d
+}
+
+.addressFinder_MuiInputBase-input__Ccq23.addressFinder_Mui-disabled__YGdgd {
+    background-color: #f9f6f4
+}
+
+.addressFinder_MuiFormLabel-root__PNBJD.addressFinder_Mui-disabled__YGdgd {
+    font-weight: 700
+}
+
+.addressFinder_countryDropdown__5mJqI {
+    position: absolute;
+    right: 0;
+    top: -28px;
+    width: 100%
+}
+
+@media(max-width: 300px) {
+    .addressFinder_countryDropdown__5mJqI {
+        position:relative;
+        top: 0
+    }
+}
+
+.addressFinder_address_detail__VBK7d {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left;
+    vertical-align: middle
+}
+
+.addressFinder_location_img__2q3L5 {
+    vertical-align: middle;
+    margin-right: 10px
+}
+
+.addressFinder_address_btn__EzJI8 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left;
+    height: 50px;
+    width: 100%;
+    text-transform: inherit;
+    margin-bottom: 10px
+}
+
+.addressFinder_address_btn__EzJI8,.addressFinder_address_btn__EzJI8:hover {
+    background-color: #fbfbfd;
+    color: #006ae0
+}
+
+.addressFinder_address_btn__EzJI8 img {
+    margin-right: 5px
+}

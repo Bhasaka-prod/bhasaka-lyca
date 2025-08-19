@@ -1,0 +1,144 @@
+.FreeSimStrip_main_div__5vzEF {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #006ae0;
+    padding: 20px 0
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF {
+        padding:0 15px;
+        height: -moz-fit-content;
+        height: fit-content
+    }
+}
+
+.FreeSimStrip_main_div__5vzEF p {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.125rem;
+    font-family: GTEestiLCDisplayRegular;
+    margin: 0
+}
+
+.FreeSimStrip_main_div__5vzEF p img:nth-child(2) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-left: 9px;
+    height: 20px;
+    width: 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF p img:nth-child(2) {
+        height:20px;
+        width: 20px
+    }
+}
+
+.FreeSimStrip_main_div__5vzEF p img:first-child {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-right: 9px;
+    height: auto;
+    width: 4.937rem
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF p img:first-child {
+        height:auto;
+        width: 41px
+    }
+}
+
+.FreeSimStrip_main_div__5vzEF p strong img {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 22px;
+    width: 22px;
+    margin-left: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF p {
+        font-size:14px;
+        flex-direction: unset;
+        padding: 15px 0;
+        text-align: center;
+        line-height: 21px
+    }
+}
+
+.FreeSimStrip_main_div__5vzEF a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #fff;
+    font-size: 1.125rem;
+    font-family: GTEestiLCDisplayRegular;
+    text-align: center;
+    text-decoration: none;
+    margin-left: 9px;
+    margin-right: 9px
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF a {
+        font-size:14px;
+        margin: 0 9px 0 0;
+        gap: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        row-gap: 10px
+    }
+}
+
+.FreeSimStrip_main_div__5vzEF a img:last-child {
+    width: 14px;
+    height: 14px
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF a img:last-child {
+        margin-left:5px
+    }
+}
+
+.FreeSimStrip_main_div__5vzEF a strong {
+    margin-left: 5px
+}
+
+.FreeSimStrip_main_div__5vzEF.FreeSimStrip_app_landing_node--strip__rrPKf {
+    background: #ffdd64;
+    padding: 0;
+    height: auto
+}
+
+.FreeSimStrip_main_div__5vzEF.FreeSimStrip_app_landing_node--strip__rrPKf p,.FreeSimStrip_main_div__5vzEF.FreeSimStrip_app_landing_node--strip__rrPKf span {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 23px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .FreeSimStrip_main_div__5vzEF.FreeSimStrip_app_landing_node--strip__rrPKf p,.FreeSimStrip_main_div__5vzEF.FreeSimStrip_app_landing_node--strip__rrPKf span {
+        font-size:14px
+    }
+}

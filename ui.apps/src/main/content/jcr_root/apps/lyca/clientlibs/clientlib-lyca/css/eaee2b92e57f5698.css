@@ -1,0 +1,305 @@
+.AlreadyJoinedLyca_container__syBfK {
+    background-color: #fff;
+    margin-bottom: 200px;
+    position: relative
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_container__syBfK {
+        width:calc(100% - 30px);
+        border-radius: 5px;
+        margin-top: 10px;
+        margin-left: 15px;
+        margin-bottom: 230px
+    }
+}
+
+.AlreadyJoinedLyca_mainContent__AjuDK {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 10px 20px 0 rgba(0,0,0,.15);
+    position: absolute;
+    top: -180px;
+    width: 80%;
+    max-width: 1078px;
+    z-index: 1;
+    background-color: #fff;
+    background-size: 100%;
+    background-image: url(/_next/static/media/joinLycabackground.cbc78232.svg);
+    background-position: 100%;
+    background-size: contain;
+    background-repeat: no-repeat
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_mainContent__AjuDK {
+        background-image:url(/_next/static/media/joinedAlreadyMobileBackground.a8e6818b.svg);
+        box-shadow: 0 5px 20px 0 rgba(0,0,0,.1);
+        padding-left: 10px;
+        padding-right: 10px;
+        background-position: top;
+        background-size: auto;
+        top: -60px;
+        background-origin: content-box;
+        padding-top: 23px;
+        width: 100%
+    }
+}
+
+.AlreadyJoinedLyca_mainContent__AjuDK .InputField {
+    background-color: red
+}
+
+.AlreadyJoinedLyca_topHeader__Vj4mZ h1,.AlreadyJoinedLyca_topHeader__Vj4mZ h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 3rem;
+    line-height: 3.48rem;
+    color: #384c72;
+    margin-bottom: .25rem;
+    font-family: GTEestiLCDisplayBold
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_topHeader__Vj4mZ h1,.AlreadyJoinedLyca_topHeader__Vj4mZ h2 {
+        font-size:1.625rem;
+        line-height: 1.885rem;
+        color: #384c72;
+        margin-bottom: .7rem;
+        padding-top: 30px
+    }
+}
+
+.AlreadyJoinedLyca_topHeader__Vj4mZ p {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    margin-bottom: 1.2rem;
+    font-family: GTEestiLCDisplayRegular;
+    color: #667085;
+    text-align: center;
+    margin-top: 0
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_topHeader__Vj4mZ p {
+        font-size:14px
+    }
+}
+
+.AlreadyJoinedLyca_subHeader__NbiDB {
+    margin-bottom: 1.2rem;
+    font-family: GTEestiLCDisplayThin;
+    color: #667085
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM {
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tabContainer__6QeQK {
+    height: 42px;
+    display: flex;
+    gap: 11px;
+    margin-top: 20px;
+    margin-bottom: 30px
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tabContainer__6QeQK {
+        gap:4px;
+        overflow: auto
+    }
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP {
+    color: #344054;
+    background-color: #e8f4fe;
+    opacity: 1;
+    border-radius: 21px;
+    font-family: GTEestiLCDisplayRegular;
+    min-height: 2.06rem;
+    min-width: 130px;
+    border: 1px solid #667085;
+    text-transform: none;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP a {
+    text-transform: none;
+    color: #344054;
+    text-decoration: none
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP p {
+    position: relative;
+    z-index: 1
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP.AlreadyJoinedLyca_selected__mSycA {
+    border: none;
+    background-color: #006ae0;
+    color: #fff;
+    opacity: 1
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP.AlreadyJoinedLyca_selected__mSycA a {
+    text-transform: none;
+    color: #fff;
+    text-decoration: none
+}
+
+.AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP.AlreadyJoinedLyca_selected__mSycA p {
+    position: relative;
+    z-index: 1
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_secondContainer__Q9xjM .AlreadyJoinedLyca_tab__r7SZP {
+        height:34px;
+        border: 0;
+        min-width: 80px
+    }
+
+    .AlreadyJoinedLyca_secondContainer__Q9xjM button {
+        font-size: .875rem;
+        line-height: 1.026rem;
+        color: #667085
+    }
+}
+
+.AlreadyJoinedLyca_endIcon__Cn4I3 {
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.AlreadyJoinedLyca_endIcon__Cn4I3 button {
+    padding: 0
+}
+
+.AlreadyJoinedLyca_downloadMain__7O8l7 {
+    margin-bottom: 2.5rem;
+    margin-top: .5rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: -12px
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F {
+    margin-top: 1rem;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    height: 3.06rem;
+    justify-content: center;
+    align-items: center;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: .9rem;
+    color: #667085
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F p {
+    align-items: center;
+    display: flex
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_downloadText__oKF5F p {
+        width:100%;
+        font-size: 11.07px;
+        margin-left: 10px;
+        white-space: normal
+    }
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F p img:first-child {
+    width: 36px;
+    height: 40px
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_downloadText__oKF5F p img:first-child {
+        width:29px;
+        object-fit: scale-down
+    }
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F p img:nth-child(3) {
+    width: 14px;
+    height: 14px;
+    margin-left: 5px;
+    margin-top: 4px
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F a {
+    margin-left: 5px;
+    white-space: nowrap
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F a,.AlreadyJoinedLyca_downloadText__oKF5F a:visited {
+    font-size: 1.125rem;
+    line-height: 1.313rem;
+    color: #006ae0;
+    font-family: GTEestiLCDisplayBold;
+    text-decoration: none
+}
+
+.AlreadyJoinedLyca_downloadText__oKF5F a img {
+    position: relative;
+    top: 5px;
+    left: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_downloadText__oKF5F a {
+        font-size:11px;
+        line-height: 16px
+    }
+
+    .AlreadyJoinedLyca_downloadText__oKF5F {
+        padding: 20px 0;
+        text-decoration: none
+    }
+}
+
+.AlreadyJoinedLyca_box__jALBD {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 6.25rem;
+    margin-bottom: 2rem;
+    background-color: #deded9;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color .3s ease
+}
+
+.AlreadyJoinedLyca_box__jALBD:hover {
+    background-color: #fff
+}
+
+.AlreadyJoinedLyca_boxIcon__78ucB {
+    margin-bottom: 10px
+}
+
+.AlreadyJoinedLyca_boxContent__5vMWN {
+    font-size: .75rem;
+    color: #384c72;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .AlreadyJoinedLyca_fixContainerHeight__CyzZp {
+        max-height:425px
+    }
+}

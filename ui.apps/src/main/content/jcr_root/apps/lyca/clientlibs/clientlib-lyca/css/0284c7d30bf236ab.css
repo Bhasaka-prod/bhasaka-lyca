@@ -1,0 +1,2577 @@
+.DeliveryTo_subHead___LlaS {
+    color: #878787;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 17px;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.DeliveryTo_mainGrid__kOrf9 {
+    position: relative
+}
+
+.DeliveryTo_mainGrid__kOrf9 [class*=MuiGrid-container] {
+    margin-top: 0
+}
+
+.DeliveryTo_phoneNumberContainer__NqvYo {
+    margin: 20px 0
+}
+
+.DeliveryTo_enterAddressText___foDD {
+    font-size: 1rem;
+    color: #2c68d8;
+    font-weight: 400;
+    line-height: 18.56px;
+    cursor: pointer;
+    font-family: GTEestiLCDisplayRegular;
+    width: -moz-fit-content;
+    width: fit-content
+}
+
+@media only screen and (max-width: 768px) {
+    .DeliveryTo_enterAddressText___foDD {
+        margin-bottom:10px
+    }
+}
+
+.DeliveryTo_weMayContactYouForYourSIMDelivery__WcVFc {
+    display: flex;
+    gap: 6px;
+    font-size: 1rem;
+    color: #667085;
+    font-weight: 400;
+    line-height: 18.56px;
+    margin-top: 10px;
+    font-family: GTEestiLCDisplayRegular;
+    width: -moz-fit-content;
+    width: fit-content
+}
+
+@media only screen and (max-width: 768px) {
+    .DeliveryTo_weMayContactYouForYourSIMDelivery__WcVFc {
+        margin-bottom:10px
+    }
+}
+
+.DeliveryTo_addTocardWrapper__euZZS,.DeliveryTo_fromAddTocard__nCB82 {
+    width: 100%
+}
+
+.DeliveryTo_formContainer__Z7SmA,.DeliveryTo_formContainer_confirmed__th8P_ {
+    padding: 32px 68px 28px;
+    width: 680px;
+    background-color: #fbfbfd
+}
+
+.DeliveryTo_flexRow__0R9o_.DeliveryTo_formContainer_confirmed__th8P_,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_flexRow__0R9o_ {
+    display: flex;
+    justify-content: space-between
+}
+
+.DeliveryTo_formContainer_confirmed__th8P_ {
+    background-color: #fff
+}
+
+.DeliveryTo_formContainer__Z7SmA .DeliveryTo_findAddress__ab9US,.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_findAddress__ab9US {
+    text-transform: none;
+    background-color: #2c68d8;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .DeliveryTo_formContainer__Z7SmA,.DeliveryTo_formContainer_confirmed__th8P_ {
+        width:100%;
+        padding: 20px
+    }
+}
+
+@media(max-width: 300px) {
+    .DeliveryTo_formContainer__Z7SmA,.DeliveryTo_formContainer_confirmed__th8P_ {
+        width:280px
+    }
+}
+
+.DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e {
+    padding: 0;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e {
+        padding:0 15px;
+        width: 100%
+    }
+}
+
+@media(max-width: 300px) {
+    .DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e {
+        padding:0
+    }
+}
+
+.DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_autRenewMain__q_N_n,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e .DeliveryTo_autRenewMain__q_N_n {
+    border: 1px solid #eaeaea;
+    border-radius: 4px;
+    padding: 12px 34px 8px 16px;
+    margin-top: 10px;
+    background-color: #fffae2
+}
+
+.DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_autRenewMain__q_N_n img,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e .DeliveryTo_autRenewMain__q_N_n img {
+    margin-top: 7px
+}
+
+.DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_autRenewMain__q_N_n .DeliveryTo_payAuto__349na,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e .DeliveryTo_autRenewMain__q_N_n .DeliveryTo_payAuto__349na {
+    color: #344054;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.DeliveryTo_addTocard__K1f2e.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_autRenewMain__q_N_n .DeliveryTo_method__jzZlo,.DeliveryTo_formContainer__Z7SmA.DeliveryTo_addTocard__K1f2e .DeliveryTo_autRenewMain__q_N_n .DeliveryTo_method__jzZlo {
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.DeliveryTo_formContainer__Z7SmA .DeliveryTo_textHead__xPYvG,.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_textHead__xPYvG {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.DeliveryTo_formContainer__Z7SmA .DeliveryTo_freeSimHead__YtGm_,.DeliveryTo_formContainer_confirmed__th8P_ .DeliveryTo_freeSimHead__YtGm_ {
+    margin-bottom: 19px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.DeliveryTo_formContainer__Z7SmA #selectTextField,.DeliveryTo_formContainer__Z7SmA #selectTextField .MuiGrid-item,.DeliveryTo_formContainer__Z7SmA #selectTextField .MuiGrid-item .MuiTextField-root,.DeliveryTo_formContainer_confirmed__th8P_ #selectTextField,.DeliveryTo_formContainer_confirmed__th8P_ #selectTextField .MuiGrid-item,.DeliveryTo_formContainer_confirmed__th8P_ #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.DeliveryTo_findAddressButton__tJPut {
+    height: 50px;
+    background: #2c68d8;
+    border-radius: 4px;
+    box-shadow: none;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    width: 100%;
+    line-height: 14px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #fbfbfd;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    text-transform: none
+}
+
+.DeliveryTo_findAddressButton__tJPut:hover {
+    background: #2c68d8
+}
+
+.DeliveryTo_findAddressButton__tJPut:disabled {
+    background: #ddd;
+    border: 1px solid #ddd;
+    color: #344054;
+    opacity: 1
+}
+
+@media only screen and (max-width: 768px) {
+    .DeliveryTo_findAddressButton__tJPut {
+        margin-bottom:10px
+    }
+}
+
+.DeliveryTo_alert__nXcGK {
+    color: #ff4d4d;
+    font-family: GTEestiLCDisplayRegular;
+    border: 1px solid #ff4d4d;
+    background-color: #f5f5f7
+}
+
+.DeliveryTo_address_detail__6u0WK {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+.DeliveryTo_changeButton__hLrH8 {
+    font-size: 15px;
+    font-family: GTEestiLCDisplayRegular;
+    padding: 0 0 0 revert-layer;
+    position: relative;
+    right: -2px;
+    color: #5587ea
+}
+
+@media only screen and (max-width: 768px) {
+    .DeliveryTo_changeButton__hLrH8 {
+        position:inherit;
+        right: auto
+    }
+}
+
+.input_inputPadding1__8CH_Z input {
+    padding: 12.5px 0 2.5px 8px!important
+}
+
+.input_inputNOPadding1__BMEfZ input {
+    padding: 1.5px 0 8.5px 8px!important
+}
+
+.input_listText__PU8Mt {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.HotSIM_hotSIMSwitch_Portin__tXKcs.HotSIM_mainHead__H5Wjs,.HotSIM_hotSimHead__2cmbK {
+    background-color: #fff;
+    padding: 32px 68px 28px;
+    width: 680px
+}
+
+.HotSIM_hotSimHead__2cmbK {
+    font-weight: 400;
+    font-family: GTEestiLCDisplayRegular
+}
+
+@media only screen and (max-width: 768px) {
+    .HotSIM_hotSimHead__2cmbK {
+        width:100%;
+        padding: 30px 20px 20px
+    }
+}
+
+@media(max-width: 300px) {
+    .HotSIM_hotSimHead__2cmbK {
+        width:280px
+    }
+}
+
+.HotSIM_hotSimHead__2cmbK p {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.HotSIM_hotSimHead__2cmbK .HotSIM_textHead__kv6Oj {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 17px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.HotSIM_hotSimHead__2cmbK .HotSIM_radioButton__wdMJN {
+    width: 20px;
+    height: 20px
+}
+
+.OrderSummary_fullWidth__ZRMgo {
+    width: 100%
+}
+
+.OrderSummary_formContainer__tL9nO {
+    background-color: #fff;
+    padding: 23px 68px 32px 70px;
+    width: 680px
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO {
+        width:100%;
+        padding: 32px 20px
+    }
+}
+
+@media(max-width: 350px) {
+    .OrderSummary_formContainer__tL9nO {
+        width:280px
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_textHead__srmg0 {
+    padding-bottom: 14px;
+    margin-bottom: 9.5px;
+    font-size: 20px;
+    line-height: 17px;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    border-bottom: 1px solid #f2f2f2
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_simType__hCOyA {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054;
+    line-height: 18.56px
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_simType__hCOyA {
+        width:auto;
+        font-size: 16px;
+        height: auto
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_simType__hCOyA .OrderSummary_summaryText_amount__b7QCA {
+    font-size: 18px
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_simType__hCOyA {
+        font-family:GTEestiLCDisplayRegular
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_regulatoryFeeSection__DgmFt {
+    border-bottom: 1px solid #bec6d5;
+    padding: 8px 0 10px 8px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_regulatoryFeeSection__DgmFt .OrderSummary_summaryText__cIny6 {
+    font-family: GTEestiLCDisplayRegular
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_regulatoryFeeSection__DgmFt .OrderSummary_summaryText__cIny6 {
+        color:#667085;
+        font-size: 14px
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_yellowTag__gJ38o {
+    display: flex;
+    gap: 5px;
+    background-color: #ffdd64;
+    border-radius: 30px;
+    font-size: 14px;
+    padding: 3px 6px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_yellowTag__gJ38o span {
+    text-decoration: line-through
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_yellowTag__gJ38o {
+        padding:3px 10px;
+        font-size: 10px
+    }
+
+    .OrderSummary_formContainer__tL9nO .OrderSummary_yellowTag__gJ38o span {
+        color: #667085
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_summaryText__cIny6 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #667085;
+    line-height: 18.56px;
+    font-family: GTEestiLCDisplayRegular;
+    margin-bottom: 0;
+    margin-top: 2.5px
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_summaryText__cIny6 {
+        width:auto;
+        font-size: 15px;
+        margin-top: 0
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_summaryText__cIny6 .OrderSummary_summaryText_amount__b7QCA {
+    font-size: 18px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_units__vlG7P {
+    font-size: 14px;
+    color: #8d8d8d;
+    line-height: 18.56px;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_topupSection__0__mp {
+    margin-bottom: 10px;
+    margin-top: 10px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_familyPlanPhNoText__e6_uL {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18.56px;
+    color: #344054
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_familyplanSavings__u0cv6 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    background-color: #a8f9d4;
+    color: #46286e;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius: 20px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_familyplanSavingsAmount__OlMvh {
+    text-decoration: line-through
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_familyPlanOrderDetailBottomTxt__5onth {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.24px;
+    color: #8d8d8d;
+    margin-bottom: 18px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_summaryTextPromo__vNPR_ {
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 18.56px;
+    height: 22px;
+    padding-top: 4px!important;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_summaryTextPromo__vNPR_ {
+        font-size:15px;
+        width: auto
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_summaryTextPromo__vNPR_ .OrderSummary_summaryText_amount__b7QCA {
+    font-size: 18px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_savingBox__t9k_9 {
+    padding: 4px 9px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_savingBox__t9k_9 p {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    border-radius: 12px;
+    background-color: #a8f9d4
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_price__5wW3I {
+    font-size: 18px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 20.88px;
+    height: 22px;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_price__5wW3I {
+        font-size:22px;
+        color: #667085
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_regulatoryPrice__81zPA {
+    color: #344054;
+    font-size: 18px
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_savingPercent__w_tEL {
+    color: #344054;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 16px;
+    height: 22px;
+    background-color: #a8f9d4;
+    border-radius: 30px;
+    padding: 3px 10px;
+    gap: 2px
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_savingPercent__w_tEL {
+        padding:3px;
+        margin-right: 8px
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_taxStyle__iA_Qq {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24.84px;
+    color: #bec6d5;
+    font-family: GTEestiLCDisplayThin
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_total__HBrR8 {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 24.84px;
+    color: #667085;
+    height: 18px;
+    width: 31.91px;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_total__HBrR8 {
+        font-size:16px
+    }
+}
+
+.OrderSummary_formContainer__tL9nO .OrderSummary_priceTotal__DTjPZ {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 27.84px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .OrderSummary_formContainer__tL9nO .OrderSummary_priceTotal__DTjPZ {
+        font-size:24px
+    }
+}
+
+.OrderSummary_offer_high_light__2U7zj {
+    background: #ffdd64;
+    font-family: GTEestiLCDisplayRegular;
+    padding: 3px 8px;
+    width: max-content;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    border: 0;
+    border-radius: 20px;
+    position: relative;
+    margin-right: 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .familyPlanPrimaryLine_primaryText__e_sG2 {
+        display:flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px
+    }
+}
+
+.familyPlanPrimaryLine_checkoutPrimaryIcon__Z1iSx {
+    width: 1.231em;
+    height: .889em
+}
+
+@media only screen and (max-width: 768px) {
+    .familyPlanPrimaryLine_checkoutPrimaryIcon__Z1iSx {
+        width:1.11em;
+        height: .8em
+    }
+}
+
+.ctaModal_deleteModal__3ADku {
+    width: 450px;
+    height: 80vh;
+    background-color: #fbfbfd;
+    border-radius: 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .ctaModal_deleteModal__3ADku {
+        width:auto
+    }
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_header__Nr_MT button {
+    position: absolute;
+    right: 20px;
+    top: -35px;
+    z-index: 1
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_content__3aykb {
+    text-align: center;
+    display: block
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_content__3aykb img {
+    margin: auto;
+    width: 66px;
+    height: 66px
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_heading__JgQil {
+    margin-top: 20%;
+    margin-bottom: 40px;
+    text-align: center;
+    width: inherit;
+    font-size: 34px;
+    line-height: 39.8px;
+    color: #344054;
+    font-family: GTEestiLCDisplayBold
+}
+
+@media only screen and (max-width: 768px) {
+    .ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_heading__JgQil {
+        font-size:26px;
+        margin-bottom: 0
+    }
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_deleteText__OxaN9 {
+    color: #667085;
+    text-align: center;
+    font-size: 16px;
+    line-height: 18.56px;
+    font-family: GTEestiLCDisplayRegular;
+    margin: 0 5% 30px
+}
+
+@media only screen and (max-width: 768px) {
+    .ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_deleteText__OxaN9 {
+        font-size:15px;
+        margin: 0 9%
+    }
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_button__MsRP6 {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    min-height: 50px;
+    background-color: #08dc7d;
+    color: #344054;
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 0;
+    font-size: 16px;
+    font-family: GTEestiLCDisplayMedium;
+    box-shadow: none
+}
+
+@media only screen and (max-width: 768px) {
+    .ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_button__MsRP6 {
+        min-height:30px;
+        font-size: 16px
+    }
+}
+
+.ctaModal_deleteModal__3ADku .ctaModal_content__3aykb .ctaModal_button__MsRP6.ctaModal_link__Swvaz {
+    border: 1px solid #006ae0;
+    border-radius: 4px;
+    background-color: rgba(0,0,0,0);
+    color: #006ae0
+}
+
+.CustomDrawer_success_drawer__RCuA9 .MuiPaper-root {
+    border-top-left-radius: .25rem;
+    border-top-right-radius: .25rem;
+    overflow-y: inherit
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh {
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 42px;
+    max-width: 600px
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanRestrictionModal_basket_full_container__DTsWh {
+        margin-top:24px;
+        width: 100%;
+        height: auto
+    }
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_sub_container__4OAyn {
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: flex-end;
+    margin-left: 42px;
+    margin-right: 42px;
+    margin-bottom: 46px
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_sub_container__4OAyn {
+        margin-left:24px;
+        margin-right: 24px
+    }
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_sub_container__4OAyn .FamilyPlanRestrictionModal_content_section__780EB {
+    text-align: center;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: .01em;
+    color: #667085;
+    margin-bottom: 24%
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_sub_container__4OAyn .FamilyPlanRestrictionModal_content_section__780EB p:first-child {
+    margin-top: 0;
+    margin-bottom: 40px
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_sub_container__4OAyn .FamilyPlanRestrictionModal_title_section__6sqYq {
+    text-align: center;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 30px;
+    letter-spacing: .01em;
+    color: #344054;
+    margin-bottom: 4%
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_sub_container__4OAyn .FamilyPlanRestrictionModal_title_section__6sqYq p {
+    font-size: 24px;
+    line-height: 27.84px;
+    margin-bottom: 0;
+    margin-top: 16px
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_header__IlhaR button {
+    position: absolute;
+    background: #006ae0;
+    height: 53px;
+    width: 53px;
+    border-radius: 50%;
+    right: 38px;
+    top: -28px
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_header__IlhaR button {
+        right:0
+    }
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_btn_container__xa6Sq {
+    width: 100%
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_btn_container__xa6Sq button {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    border-radius: 4px;
+    width: 100%;
+    height: 50px;
+    background: #08dc7d;
+    color: #344054;
+    box-shadow: none;
+    margin-bottom: 8px
+}
+
+.FamilyPlanRestrictionModal_basket_full_container__DTsWh .FamilyPlanRestrictionModal_btn_container__xa6Sq button.FamilyPlanRestrictionModal_secondButton__UCjoI {
+    border: 1px solid #006ae0;
+    background: #fff;
+    color: #2c68d8
+}
+
+.FamilyPlanOrderSummary_fullWidth__bj_TZ {
+    width: 100%
+}
+
+.FamilyPlanOrderSummary_divider__HgQtf {
+    background-color: unset
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS {
+    background-color: #fff;
+    padding: 32px 68px;
+    width: 680px
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanOrderSummary_formContainer__q7JgS {
+        width:100%;
+        padding: 32px 20px
+    }
+}
+
+@media(max-width: 350px) {
+    .FamilyPlanOrderSummary_formContainer__q7JgS {
+        width:280px
+    }
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_textHead__k5_Nb {
+    margin-bottom: 14px;
+    font-size: 20px;
+    line-height: 18px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_planName__oATKu {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 18.56px;
+    color: #344054
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_price__Ictx5 {
+    font-size: 18px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 20.88px;
+    height: 22px;
+    color: #667085;
+    padding-top: 6px
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_price__Ictx5 {
+        font-size:18px;
+        color: #667085
+    }
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_savingPercent__AgIqV {
+    color: #344054;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 16px;
+    height: 22px;
+    background-color: #a8f9d4;
+    border-radius: 30px;
+    padding: 3px 10px;
+    gap: 2px
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_savingPercent__AgIqV {
+        padding:3px;
+        margin-right: 8px
+    }
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_taxStyle__0AqEG {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24.84px;
+    color: #bec6d5;
+    font-family: GTEestiLCDisplayThin
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_total__7YWgM {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_total__7YWgM {
+        font-size:15px
+    }
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_priceTotal__5uMat {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 25.52px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_summaryText__TeQNr {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 18px;
+    color: #667085
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_familyPlanPhNoText__nwi6z {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    line-height: 18.56px;
+    color: #344054
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_familyplanSavings__DtT8s {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    background-color: #a8f9d4;
+    color: #46286e;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius: 20px
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_familyplanSavingsAmount__vUZBT {
+    text-decoration: line-through
+}
+
+.FamilyPlanOrderSummary_formContainer__q7JgS .FamilyPlanOrderSummary_familyPlanOrderDetailBottomTxt__mRF_m {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    line-height: 16.24px;
+    color: #8d8d8d;
+    margin-bottom: 24.28px
+}
+
+.ActivateSim_ActivateSimMain__cJ35s {
+    padding: 42px 66px;
+    background-color: #fff;
+    border-radius: 8px
+}
+
+@media only screen and (max-width: 768px) {
+    .ActivateSim_ActivateSimMain__cJ35s {
+        padding:32px 44px
+    }
+}
+
+@media only screen and (max-width: 768px)and (max-width:450px) {
+    .ActivateSim_ActivateSimMain__cJ35s {
+        padding:32px 3rem
+    }
+}
+
+@media only screen and (max-width: 768px)and (max-width:400px) {
+    .ActivateSim_ActivateSimMain__cJ35s {
+        padding:32px 2rem
+    }
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_heading__5ygmo {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 23.2px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_subHead__WMvMN {
+    color: #878787;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 16.24px;
+    margin-bottom: 24px;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_textHead__98djp {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 17px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_iccidInfo__ZUHvX {
+    font-size: 14px;
+    color: #b5bed1;
+    line-height: 16.24px;
+    margin-top: 8px;
+    font-family: GTEestiLCDisplayLight
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_cardHolder__IYoPa {
+    position: relative;
+    top: -13px
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_submit_btn_conatainer__S9pmj {
+    margin-top: 24px;
+    text-align: center
+}
+
+@media only screen and (max-width: 768px) {
+    .ActivateSim_ActivateSimMain__cJ35s .ActivateSim_submit_btn_conatainer__S9pmj {
+        margin-top:12px
+    }
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_submit_btn_conatainer__S9pmj .ActivateSim_submit_btn__HjxWK {
+    height: 50px;
+    width: 100%;
+    background-color: #08dc7d;
+    border-radius: 4px;
+    font: normal normal 500 1rem/18.56px GTEestiLCDisplayMedium;
+    color: #344054;
+    text-transform: none;
+    margin-bottom: 12px
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_submit_btn_conatainer__S9pmj .ActivateSim_submit_btn__HjxWK:disabled {
+    background: #ddd;
+    pointer-events: all;
+    cursor: not-allowed;
+    color: #667085
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_formDetailsContainer__0NLW_ .ActivateSim_formDetails__80mJG {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.2rem;
+    font-family: GTEestiLCDisplayRegular;
+    color: #667085;
+    word-wrap: break-word;
+    width: 100%
+}
+
+.ActivateSim_ActivateSimMain__cJ35s .ActivateSim_alert__wBkPk {
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm {
+    width: 100%;
+    margin-bottom: 42px
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer],.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_rightBox] {
+    width: 100%
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_rightBox] span {
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_rightBox] {
+        padding-left:28px;
+        width: 70%
+    }
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_innerBox] {
+    box-shadow: none
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_innerBox] p {
+    display: flex
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_border_left] {
+    border-left: 4px solid #08dc7d;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] {
+        margin-left:8px
+    }
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_plan_text] {
+    font-family: GTEestiLCDisplayMedium
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_view_more] {
+    margin-top: 13px
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_price] {
+    font-family: GTEestiLCDisplayRegular
+}
+
+@media(min-width: 700px) {
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] {
+        width:100%
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_rightBox] {
+        width: 100%;
+        padding-left: 20px;
+        min-height: 110px;
+        height: 100%;
+        padding-top: 6px
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_rightBox] p {
+        font-size: 14px
+    }
+}
+
+@media only screen and (min-width: 700px)and (max-width:768px) {
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_rightBox] {
+        padding-left:28px
+    }
+}
+
+@media(min-width: 700px) {
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] {
+        margin-left:2px
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer]>button:first-child {
+        min-width: auto
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_innerBox] {
+        min-height: 110px;
+        height: 100%;
+        min-width: 122px;
+        justify-content: center;
+        padding-top: 0
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_innerBox] [class*=QuickTopUpPlan_data] {
+        font-size: 28px
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_innerBox] [class*=QuickTopUpPlan_price] {
+        font-size: 20px
+    }
+
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] [class*=QuickTopUpPlan_innerBox] [class*=QuickTopUpPlan_bottomText] {
+        font-size: 14px
+    }
+}
+
+@media only screen and (min-width: 700px)and (max-width:768px) {
+    .AddNewLinePlanDetails_renewPlanContainer__d4yJm [class*=QuickTopUpPlanCardContainer] [class*=QuickTopUpPlan_boxContainer] {
+        margin-left:8px
+    }
+}
+
+.AddNewLinePlanDetails_renewPlanContainer__d4yJm:last-child {
+    margin-bottom: 0
+}
+
+.AddNewLinePlanDetails_formContainer__5Rw2p {
+    background-color: #fff;
+    padding: 32px 70px;
+    width: 680px
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLinePlanDetails_formContainer__5Rw2p {
+        width:100%;
+        padding: 32px 20px
+    }
+}
+
+@media(max-width: 350px) {
+    .AddNewLinePlanDetails_formContainer__5Rw2p {
+        width:280px
+    }
+}
+
+.AddNewLinePlanDetails_formContainer__5Rw2p .AddNewLinePlanDetails_heading__cJptm {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+.AddNewLinePlanDetails_formContainer__5Rw2p .AddNewLinePlanDetails_sub_text__iTowq {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085
+}
+
+.AddNewLinePlanDetails_formContainer__5Rw2p .AddNewLinePlanDetails_blue_text__5NMGJ {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.AddNewLinePlanDetails_formContainer__5Rw2p .AddNewLinePlanDetails_custom_input_field__veNch button.AddNewLinePlanDetails_MuiButtonBase-root__e1Z3s.AddNewLinePlanDetails_MuiIconButton-root__hSKjA.AddNewLinePlanDetails_MuiIconButton-sizeMedium__7GzHU.AddNewLinePlanDetails_css-78trlr-MuiButtonBase-root-MuiIconButton-root__TsQgL {
+    display: none
+}
+
+.AddNewLinePlanDetails_font_dark_color__SX3oV {
+    font-size: 24px;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.AddNewLineOrderSummary_fullWidth__T6h3M {
+    width: 100%
+}
+
+.AddNewLineOrderSummary_divider__oXVqf {
+    background-color: unset
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g {
+    background-color: #fff;
+    padding: 32px 68px;
+    width: 680px
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLineOrderSummary_formContainer__1RD0g {
+        width:100%;
+        padding: 32px 20px
+    }
+}
+
+@media(max-width: 350px) {
+    .AddNewLineOrderSummary_formContainer__1RD0g {
+        width:280px
+    }
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_textHead__JV1lG {
+    display: flex;
+    flex-direction: column;
+    gap: 9.11px;
+    margin-bottom: 14px;
+    font-size: 20px;
+    line-height: 18px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_textHead__JV1lG span {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 18px;
+    text-align: left;
+    color: #667085
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_planName__kEgWP {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 18.56px;
+    color: #344054
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_price__QojJF {
+    font-size: 18px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 20.88px;
+    height: 22px;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_price__QojJF {
+        font-size:22px;
+        color: #667085
+    }
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_savingPercent__6Yi5K {
+    color: #344054;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 16px;
+    height: 22px;
+    background-color: #a8f9d4;
+    border-radius: 30px;
+    padding: 3px 10px;
+    gap: 2px
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_savingPercent__6Yi5K {
+        padding:3px;
+        margin-right: 8px
+    }
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_taxStyle__xECut {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 24.84px;
+    color: #bec6d5;
+    font-family: GTEestiLCDisplayThin
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_total__vnw9V {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_total__vnw9V {
+        font-size:15px
+    }
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_priceTotal__DIpAp {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 25.52px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_summaryText__d7RWP {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 18px;
+    color: #667085
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_familyPlanPhNoText__MMUdw {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    line-height: 18.56px;
+    color: #344054
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_familyplanSavings__oo1Ww {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    background-color: #ffdd64;
+    color: #46286e;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius: 20px
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_familyplanSavingsAmount__th_c_ {
+    text-decoration: line-through
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_familyPlanOrderDetailBottomTxt__AIE8R {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    line-height: 16.24px;
+    color: #8d8d8d;
+    margin-bottom: 24.28px
+}
+
+.AddNewLineOrderSummary_formContainer__1RD0g .AddNewLineOrderSummary_planCost__vCOND {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15.08px;
+    text-align: right;
+    color: #667085
+}
+
+.PlanCard_container__L8eVA {
+    min-width: 255px;
+    width: 100%;
+    height: -moz-fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fff;
+    border: 1px solid #b5bed1;
+    border-radius: 4px;
+    position: relative;
+    box-shadow: 0 0 10px 0 rgba(52,64,84,.2);
+    height: inherit;
+    padding: 15px 0
+}
+
+@media(max-width: 300px) {
+    .PlanCard_container__L8eVA {
+        max-width:275px
+    }
+}
+
+.PlanCard_container_long_plan__vKVXM {
+    width: 344px
+}
+
+.PlanCard_textLabel__o8_P0 {
+    border-top: 1px solid #b5bed1;
+    text-align: center;
+    padding-top: 10px;
+    font-weight: 400;
+    color: #667085;
+    margin: 0
+}
+
+.PlanCard_high_light__PUZEi {
+    display: none;
+    background: #ffdd64;
+    font-family: GTEestiLCDisplayRegular;
+    padding: 6px 24px 5px;
+    width: max-content;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054;
+    border: 0;
+    border-radius: 4px;
+    position: absolute;
+    top: -15px;
+    left: 24px
+}
+
+@media(max-width: 300px) {
+    .PlanCard_high_light__PUZEi {
+        padding:6px 10px 5px;
+        left: 10px
+    }
+}
+
+.PlanCard_plan_name_details_row__CiIsu {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    margin: 28px 24px 12px
+}
+
+@media(max-width: 300px) {
+    .PlanCard_plan_name_details_row__CiIsu {
+        margin:28px 10px 10px
+    }
+}
+
+.PlanCard_plan_name_details_row__CiIsu .PlanCard_plan_main_title__15OPG {
+    color: #87909f;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 19.72px;
+    letter-spacing: 0
+}
+
+.PlanCard_plan_name_details_row__CiIsu .PlanCard_plan_icons___MEki {
+    display: flex;
+    gap: 6px
+}
+
+.PlanCard_plan_name_details_row_family__ruQRD {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4px 24px 10px
+}
+
+.PlanCard_plan_name_details_row_family__ruQRD .PlanCard_plan_main_title_family__WMLC7 {
+    color: #797979;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 19.72px;
+    letter-spacing: 0
+}
+
+.PlanCard_plan_name_details_row_family__ruQRD .PlanCard_plan_icons___MEki {
+    display: flex;
+    gap: 6px
+}
+
+.PlanCard_plan_name_details_row_family_image__BOKO0 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 24px 0
+}
+
+.PlanCard_plan_name_details_row_family_image__BOKO0 .PlanCard_plan_main_title_family__WMLC7 {
+    color: #797979;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 19.72px;
+    letter-spacing: 0
+}
+
+.PlanCard_plan_name_details_row_family_image__BOKO0 .PlanCard_plan_icons___MEki {
+    display: flex;
+    gap: 6px
+}
+
+.PlanCard_flex_row_end__MnkkF {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end
+}
+
+.PlanCard_plans_old_price_strike_out__uxd2o {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+    letter-spacing: 0;
+    text-align: right;
+    color: #87909f;
+    text-decoration: line-through
+}
+
+@media(max-width: 300px) {
+    .PlanCard_plans_old_price_strike_out__uxd2o {
+        margin-right:10px
+    }
+}
+
+.PlanCard_plans_old_price_strike_out_currency__i2H5b {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: end;
+    color: #87909f
+}
+
+.PlanCard_plans_top_sec__1FS78 {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20.6px 10px;
+    border-right: none;
+    color: #344054
+}
+
+@media(max-width: 300px) {
+    .PlanCard_plans_top_sec__1FS78 {
+        padding:0 10px
+    }
+}
+
+.PlanCard_plans_top_sec__1FS78 .PlanCard_plans_validity__Xxdjd {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0;
+    color: #344054
+}
+
+.PlanCard_plans_top_sec__1FS78 .PlanCard_plans_data_volume__pVzth {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0;
+    text-align: left
+}
+
+.PlanCard_plans_top_sec__1FS78 .PlanCard_plans_new_price__Y3ax1 {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 22px;
+    line-height: 27.6px;
+    letter-spacing: 0;
+    text-align: right;
+    height: 46px
+}
+
+.PlanCard_plans_top_sec__1FS78 .PlanCard_plans_new_price__Y3ax1 .PlanCard_plan_currency__Vjqyv {
+    font-size: 26px;
+    line-height: 26px
+}
+
+.PlanCard_plans_top_sec__1FS78 .PlanCard_plan-new-currency__zR5vM {
+    font-size: 16px
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr {
+    padding: 12px 0
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO {
+    display: flex;
+    padding: 0 1.5rem;
+    color: #344054
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_circleContainer__ZFdSN {
+    background-color: #ffdd64;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    position: relative
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_circleContainer__ZFdSN .PlanCard_circleText__mMh68 {
+    font-size: 14px;
+    color: #2f2f2f;
+    position: absolute;
+    text-align: center;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_plans_validity__Xxdjd {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0;
+    color: #344054
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_plans_data_volume__pVzth {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #ffdd64
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_plans_new_price__Y3ax1 {
+    display: flex;
+    align-items: center;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0;
+    text-align: right
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_plans_new_price__Y3ax1 .PlanCard_plan_currency__Vjqyv {
+    font-size: 26px;
+    line-height: 26px
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_plans_new_price__Y3ax1 .PlanCard_baseInside__Szz8A {
+    font-family: GTEestiLCDisplayThin;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+    letter-spacing: 0;
+    text-align: end;
+    color: #87909f;
+    text-decoration: line-through
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_additionalLine__ZKjT_ p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    color: #797979;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_payOnActivation__2m_qU {
+    background-color: #fedcdc
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family__UPRQO .PlanCard_payOnActivation__2m_qU p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium;
+    border-radius: 12px,0,0,12px
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg {
+    display: flex;
+    padding: 0 0 0 1.5rem;
+    color: #344054;
+    margin-top: 11px
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_circleContainer__ZFdSN {
+    background-color: #ffdd64;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    position: relative
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_circleContainer__ZFdSN .PlanCard_circleText__mMh68 {
+    font-size: 14px;
+    color: #2f2f2f;
+    position: absolute;
+    text-align: center;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_plans_validity__Xxdjd {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0;
+    color: #344054
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_plans_data_volume__pVzth {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0;
+    text-align: left
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_plans_new_price__Y3ax1 {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0;
+    text-align: right
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_plans_new_price__Y3ax1 .PlanCard_plan_currency__Vjqyv {
+    font-size: 26px;
+    line-height: 26px
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_additionalLine__ZKjT_ p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    color: #797979;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_payOnActivation__2m_qU {
+    background-color: #fedcdc;
+    padding: 4px 18px 5px 22px;
+    border-radius: 12px 0 0 12px
+}
+
+.PlanCard_secondTopSecFamilyPlan__jOfmr .PlanCard_plans_top_sec_family_2__Z1Hqg .PlanCard_payOnActivation__2m_qU p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    border-radius: 12px,0,0,12px
+}
+
+.PlanCard_horizontal__UYbVH {
+    margin-top: 12px;
+    border: .5px dashed #eaeaea
+}
+
+.PlanCard_flex_column__rgK6c {
+    display: flex;
+    flex-direction: column;
+    justify-content: center
+}
+
+.PlanCard_text_right__N9uYd {
+    text-align: right
+}
+
+.PlanCard_eachLine__Ov7I1 {
+    padding: 0 1.5rem
+}
+
+.PlanCard_eachLine__Ov7I1 p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    color: #87909f;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PlanCard_buynow_details_row__N4VRO {
+    padding: 0 1.5rem;
+    display: none;
+    justify-content: center;
+    font-family: GTEestiLCDisplayLight;
+    align-items: center;
+    height: 40px;
+    gap: 10px;
+    margin-top: 30px
+}
+
+@media(max-width: 300px) {
+    .PlanCard_buynow_details_row__N4VRO {
+        padding:0 10px
+    }
+}
+
+.PlanCard_buynow_details_row__N4VRO button {
+    font-size: 16px;
+    font-family: GTEestiLCDisplayMedium;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    text-transform: none;
+    height: 40px;
+    border-radius: 4px;
+    box-shadow: none
+}
+
+@media(max-width: 300px) {
+    .PlanCard_buynow_details_row__N4VRO button {
+        padding-left:10px;
+        padding-right: 10px
+    }
+}
+
+.PlanCard_buynow_details_row__N4VRO .PlanCard_filledMarketingCta__UWAVa,.PlanCard_buynow_details_row__N4VRO .PlanCard_filled__RfKnK {
+    background: #08dc7d
+}
+
+.PlanCard_buynow_details_row__N4VRO .PlanCard_filledMarketingCta__UWAVa a {
+    text-decoration: none;
+    color: #344054;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: none
+}
+
+.PlanCard_buynow_details_row__N4VRO .PlanCard_filledMarketingCta__UWAVa p {
+    color: #344054;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: none
+}
+
+.PlanCard_buynow_details_row__N4VRO .PlanCard_text__SZR1Q {
+    color: #006ae0
+}
+
+.PlanCard_buynow_details_row__N4VRO .PlanCard_outline__jYEB3 {
+    border: 1px solid #bec6d5;
+    color: #667085
+}
+
+.PlanCard_view_more_btn_container__8QlKG .PlanCard_view_more_button__NBxdn {
+    font-family: GTEestiLCDisplayRegular;
+    text-transform: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18.56px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #006ae0;
+    padding-top: 16px;
+    padding-bottom: 0
+}
+
+.PlanCard_view_more_btn_container__8QlKG .PlanCard_view_more_button__NBxdn p {
+    margin: 0
+}
+
+.PlanCard_view_more_btn_container__8QlKG {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 24px;
+    padding-bottom: 18px
+}
+
+@media(max-width: 300px) {
+    .PlanCard_view_more_btn_container__8QlKG {
+        padding-right:10px
+    }
+}
+
+.PlanCard_view_more_btn_container__8QlKG .PlanCard_view_more_button_for_family__wZvl1 {
+    font-family: GTEestiLCDisplayRegular;
+    text-transform: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18.56px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #006ae0;
+    padding-top: 16px;
+    padding-bottom: 0;
+    text-decoration: underline
+}
+
+.PlanCard_view_more_btn_container__8QlKG .PlanCard_view_more_button_for_family__wZvl1 p {
+    margin: 0;
+    text-decoration: underline
+}
+
+.PlanCard_plan_extra_offers__ue9xs {
+    background: #eff8ff;
+    display: none;
+    padding: 5px 24px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+    min-height: 28px
+}
+
+@media(max-width: 300px) {
+    .PlanCard_plan_extra_offers__ue9xs {
+        padding:5px 10px
+    }
+}
+
+.PlanCard_plan_extra_offers__ue9xs .PlanCard_plan_extra_offers_txt__d7oNb {
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0
+}
+
+.PlanCard_plan_content_part__f9lx5 {
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+    margin: 1.375rem 1.5rem .5rem
+}
+
+@media(max-width: 300px) {
+    .PlanCard_plan_content_part__f9lx5 {
+        margin:1.375rem 10px .5rem
+    }
+}
+
+.PlanCard_plan_content_part__f9lx5 p {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PlanCard_monthly_data_sec__hb8z6 {
+    height: 75px;
+    border-radius: 8px;
+    background: #e3f2ff;
+    border: 1px solid #e6edf9;
+    margin: 0 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px
+}
+
+.PlanCard_monthly_data_sec__hb8z6 .PlanCard_plans_data_vol__UWMAK {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #000
+}
+
+.PlanCard_monthly_data_sec__hb8z6 .PlanCard_plans_data_month__2GsdJ {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #000
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 {
+    display: flex;
+    margin: 16px 1.5rem 0;
+    scroll-behavior: auto;
+    overflow: auto;
+    white-space: nowrap
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2::-webkit-scrollbar {
+    display: none
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2:only-child .PlanCard_monthly_plan_pricing_sec__aDPrB {
+    border-radius: 10px
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB {
+    display: flex;
+    cursor: pointer;
+    border: 1px solid #e3f2ff
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB:first-child {
+    border-radius: 10px 0 0 10px
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB:last-child {
+    border-radius: 0 10px 10px 0
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR {
+    width: 88px;
+    height: 103px;
+    padding: 10px 10px 7px 12px
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_offer__SKQwg {
+    height: 13px;
+    border-radius: 4px;
+    margin-top: 3px;
+    width: max-content;
+    padding: 2px 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffdd64
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_offer__SKQwg span {
+    font-size: 8px;
+    font-weight: 400;
+    line-height: 9.28px;
+    letter-spacing: 0;
+    color: #000
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_validity__q7xji {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 13.92px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #000
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_new_price__VyFpG {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 27.84px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #000
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_new_price__VyFpG span {
+    font-size: 18px
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_highlight__1zxp2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_highlight__1zxp2 .PlanCard_plans_old_price_strike_out_currency__i2H5b .PlanCard_bundle_validity__HBgQN {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #fff;
+    margin: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1.14px solid #dfebff;
+    appearance: none;
+    position: relative;
+    color: #fff;
+    top: -8px;
+    right: 6px
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_highlight__1zxp2 .PlanCard_plans_old_price_strike_out_currency__i2H5b .PlanCard_bundle_validity__HBgQN:hover {
+    cursor: pointer
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_highlight__1zxp2 .PlanCard_bundle_validity_radio_image__reO6K {
+    position: relative;
+    top: -3px;
+    right: -6px
+}
+
+.PlanCard_monthly_plan_pricing_sec_container__G2zx2 .PlanCard_monthly_plan_pricing_sec__aDPrB .PlanCard_monthly_price_sec_right__EMkPR .PlanCard_monthly_highlight__1zxp2 .PlanCard_bundle_validity__HBgQN:checked:after {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    position: relative;
+    content: "";
+    display: inline-block;
+    visibility: visible;
+    background-size: 100%;
+    background-image: url(/_next/static/media/redioCheckedTick.284e2151.svg)
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA {
+    padding: 0;
+    border: 1.5px solid #08dc7d
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_buynow_details_row__N4VRO,div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_high_light__PUZEi,div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_plan_content_part__f9lx5,div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_plan_extra_offers__ue9xs,div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_plan_name_details_row__CiIsu {
+    display: flex
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL {
+    border: 1px solid #b5bed1;
+    background: #21254f;
+    border-radius: 5px;
+    margin: 0 15px;
+    padding: 10px 0
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL .PlanCard_plans_data_volume__pVzth {
+    color: #ffdd64
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL .PlanCard_plans_old_price_strike_out__uxd2o {
+    color: #bec6d5!important
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL .PlanCard_plans_old_price_strike_out_currency__i2H5b {
+    color: #bec6d5
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL .PlanCard_plans_new_price__Y3ax1 {
+    color: #ffdd64
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL .PlanCard_plans_validity__Xxdjd {
+    color: #fff
+}
+
+div[class~=slick-current] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL .PlanCard_textLabel__o8_P0 {
+    color: #fff;
+    margin: 0
+}
+
+div[class~=p-carousel-item-end] .PlanCard_container__L8eVA,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA {
+    border: 1px solid #b5bed1;
+    padding: 15px 0
+}
+
+@media only screen and (max-width: 768px) {
+    div[class~=p-carousel-item-end] .PlanCard_container__L8eVA,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA {
+        padding:0;
+        border: 1.5px solid #08dc7d
+    }
+}
+
+div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_buynow_details_row__N4VRO,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_high_light__PUZEi,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_plan_content_part__f9lx5,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_plan_extra_offers__ue9xs,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_plan_name_details_row__CiIsu,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_buynow_details_row__N4VRO,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_high_light__PUZEi,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_plan_content_part__f9lx5,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_plan_extra_offers__ue9xs,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_plan_name_details_row__CiIsu {
+    display: none
+}
+
+@media only screen and (max-width: 768px) {
+    div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_buynow_details_row__N4VRO,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_high_light__PUZEi,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_plan_content_part__f9lx5,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_plan_extra_offers__ue9xs,div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_plan_name_details_row__CiIsu,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_buynow_details_row__N4VRO,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_high_light__PUZEi,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_plan_content_part__f9lx5,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_plan_extra_offers__ue9xs,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_plan_name_details_row__CiIsu {
+        display:flex
+    }
+}
+
+div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL {
+    border: 0;
+    background: rgba(0,0,0,0);
+    border-radius: 0;
+    margin: 0;
+    padding: 0
+}
+
+@media only screen and (max-width: 768px) {
+    div[class~=p-carousel-item-end] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL,div[class~=p-carousel-item-start] .PlanCard_container__L8eVA .PlanCard_smallCard__iU_RL {
+        border:1px solid #b5bed1;
+        background: #eff8ff;
+        border-radius: 5px;
+        margin: 0 15px;
+        padding: 10px 0
+    }
+}
+
+.PlanCard_selected__FbEAC {
+    border: 1.5px solid #0154b3!important;
+    background: #e3f2ff
+}
+
+.PlanCard_monthly_new_price_selected__kqtB0 {
+    color: #0154b3!important
+}
+
+.PlanCard_visibility_hidden__Uo4d6 {
+    visibility: hidden
+}
+
+.PlanCard_font_size_14__ZoLZC {
+    font-size: 14px;
+    margin-right: 0
+}
+
+.PlanCard_choiceContainer__XKoiV {
+    margin-bottom: 30px
+}
+
+.PlanCard_choiceContainer__XKoiV:hover {
+    border: 1px solid #b5bed1
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_plans_validity__Xxdjd {
+    color: #667085!important;
+    font-size: 14px;
+    line-height: 14px
+}
+
+@media only screen and (max-width: 768px) {
+    .PlanCard_choiceContainer__XKoiV {
+        width:85%;
+        margin-left: 7.5%
+    }
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_productImage__aYrsB {
+    margin-left: 8%
+}
+
+@media only screen and (max-width: 768px) {
+    .PlanCard_choiceContainer__XKoiV .PlanCard_productImage__aYrsB {
+        display:none
+    }
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_oldPriceText__RYXMN {
+    position: absolute;
+    right: 0;
+    top: 30px
+}
+
+@media only screen and (max-width: 768px) {
+    .PlanCard_choiceContainer__XKoiV .PlanCard_oldPriceText__RYXMN {
+        position:static
+    }
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_high_light__PUZEi {
+    display: flex!important;
+    right: 24px;
+    left: auto
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_plan_main_title__15OPG {
+    font-size: 14px;
+    line-height: 16.24px;
+    color: #344054
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_plan_name_details_row__CiIsu {
+    display: flex!important;
+    position: absolute;
+    left: 53%;
+    top: 20px;
+    margin: 0
+}
+
+@media only screen and (max-width: 768px) {
+    .PlanCard_choiceContainer__XKoiV .PlanCard_plan_name_details_row__CiIsu {
+        position:static;
+        margin: 10px 0 0 24px
+    }
+
+    .PlanCard_choiceContainer__XKoiV .PlanCard_plan_name_details_row__CiIsu .PlanCard_plan_main_title__15OPG {
+        color: #344054;
+        font-size: 14px
+    }
+}
+
+.PlanCard_choiceContainer__XKoiV .PlanCard_plans_data_volume__pVzth,.PlanCard_choiceContainer__XKoiV .PlanCard_plans_new_price__Y3ax1 {
+    font-size: 24px;
+    line-height: 24px;
+    color: #46286e
+}
+
+.BasketFullModal_basket_full_container__e_gdf {
+    width: 450px;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end
+}
+
+@media(max-width: 450px) {
+    .BasketFullModal_basket_full_container__e_gdf {
+        width:100vw
+    }
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_sub_container__cGsgM {
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: flex-end;
+    margin-left: 42px;
+    margin-right: 42px;
+    margin-bottom: 46px
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_sub_container__cGsgM .BasketFullModal_content_section__p3YMo {
+    text-align: center;
+    width: 70%;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: .01em;
+    color: #667085;
+    margin-bottom: 12%
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_sub_container__cGsgM .BasketFullModal_content_section__p3YMo p:first-child {
+    color: #344054
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_sub_container__cGsgM .BasketFullModal_title_section__wFJcI {
+    text-align: center;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 30px;
+    letter-spacing: .01em;
+    color: #344054;
+    margin-bottom: 6%
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_header__CMRir button {
+    position: absolute;
+    background: #006ae0;
+    height: 53px;
+    width: 53px;
+    border-radius: 50%;
+    right: 38px;
+    top: -28px
+}
+
+@media only screen and (max-width: 768px) {
+    .BasketFullModal_basket_full_container__e_gdf .BasketFullModal_header__CMRir button {
+        right:0
+    }
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_btn_container__VrKD7 {
+    width: 100%
+}
+
+.BasketFullModal_basket_full_container__e_gdf .BasketFullModal_btn_container__VrKD7 button {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    border-radius: 4px;
+    width: 100%;
+    height: 50px;
+    background: #08dc7d;
+    color: #344054;
+    box-shadow: none
+}
+
+.JumpStartOffer_jumpStart_main_container__fYWqc {
+    display: flex;
+    justify-content: center;
+    border-bottom: .5px solid #bec6d5;
+    background: #21254f;
+    padding-left: 70px;
+    border-radius: 8px;
+    margin: 4px 0 23px;
+    height: -moz-fit-content;
+    height: fit-content
+}
+
+@media only screen and (max-width: 768px) {
+    .JumpStartOffer_jumpStart_main_container__fYWqc {
+        padding-left:37px;
+        margin: 4px 23px 23px 25px
+    }
+}
+
+.JumpStartOffer_jumpStart_sub_container__dh4w1 {
+    align-items: center;
+    padding-top: 30px;
+    max-width: 1200px;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .JumpStartOffer_jumpStart_sub_container__dh4w1 {
+        padding:26px 21px 0 0
+    }
+}
+
+.JumpStartOffer_jumpStart_sub_container__dh4w1 h1 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    margin: 0;
+    color: #fff;
+    font-family: GTEestiLCDisplayMedium
+}
+
+@media only screen and (max-width: 768px) {
+    .JumpStartOffer_jumpStart_sub_container__dh4w1 h1 {
+        font-size:18px
+    }
+}
+
+@media(max-width: 1100px) {
+    .JumpStartOffer_jumpStart_sub_container__dh4w1 h1 {
+        line-height:20.88px
+    }
+}
+
+.JumpStartOffer_jumpStart_sub_container__dh4w1 ul {
+    padding-left: 0;
+    margin: 13px 0 0
+}
+
+.JumpStartOffer_jumpStart_sub_container__dh4w1 ul li {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    margin: 0;
+    color: #cfd8e4;
+    font-family: GTEestiLCDisplayRegular;
+    list-style-type: none
+}
+
+@media only screen and (max-width: 768px) {
+    .JumpStartOffer_jumpStart_sub_container__dh4w1 ul li {
+        font-size:14px
+    }
+}
+
+.JumpStartOffer_jumpStart_sub_container__dh4w1 ul li:last-child {
+    padding-bottom: 25px
+}
+
+.JumpStartOffer_jumpStart_sub_container__dh4w1 ul li img {
+    margin-right: 8.23px
+}
+
+.ValidityStrip_validity__D4HH8 {
+    display: flex;
+    gap: 5px;
+    padding-top: 7px
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidityStrip_validity__D4HH8 {
+        padding-top:5px
+    }
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_days__z2alv {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_days__z2alv span {
+    font-size: 12px;
+    line-height: 14px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_status__isnHW {
+    display: flex;
+    align-items: center;
+    gap: 8.5px
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidityStrip_validity__D4HH8 .ValidityStrip_status__isnHW {
+        align-items:flex-start
+    }
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_status__isnHW .ValidityStrip_container__VUacP {
+    display: flex;
+    gap: 4px;
+    font-size: 14px;
+    line-height: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidityStrip_validity__D4HH8 .ValidityStrip_status__isnHW .ValidityStrip_container__VUacP {
+        font-size:12px;
+        line-height: 14px;
+        color: #344054
+    }
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_status__isnHW .ValidityStrip_container__VUacP .ValidityStrip_term__KcfNm {
+    font-size: 14px;
+    line-height: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_dot__qTUaH {
+    height: 12px;
+    width: 12px;
+    border-radius: 50%
+}
+
+.ValidityStrip_validity__D4HH8 .ValidityStrip_dotStyle__hjvL_ {
+    height: 9px;
+    width: 9px;
+    border-radius: 50%
+}

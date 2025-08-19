@@ -1,0 +1,197 @@
+.WhyLycaUSA_main_container___5Q6R {
+    width: 100%;
+    display: flex;
+    justify-content: center
+}
+
+.WhyLycaUSA_main_div__JYvC1 {
+    width: 100%;
+    height: -moz-fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 1234px;
+    padding: 40px 0
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_main_div__JYvC1 {
+        padding:32px 0;
+        height: auto;
+        margin: 0 24px
+    }
+}
+
+.WhyLycaUSA_heading__EOkDy h1,.WhyLycaUSA_heading__EOkDy h2 {
+    margin-top: 0;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 56px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #384c72;
+    margin-bottom: 0
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_heading__EOkDy h1,.WhyLycaUSA_heading__EOkDy h2 {
+        margin-top:0;
+        font-size: 24px;
+        line-height: 36px
+    }
+}
+
+.WhyLycaUSA_heading__EOkDy h1 p,.WhyLycaUSA_heading__EOkDy h2 p {
+    margin: 0;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 3rem;
+    color: #384c72;
+    line-height: 55.68px
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_heading__EOkDy h1 p,.WhyLycaUSA_heading__EOkDy h2 p {
+        font-size:28px
+    }
+}
+
+.WhyLycaUSA_grid_container__hSMpt {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    height: -moz-fit-content;
+    height: fit-content;
+    margin-top: 1rem;
+    row-gap: 20px;
+    column-gap: 40px
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_grid_container__hSMpt {
+        margin-top:.5rem;
+        margin-bottom: 0
+    }
+}
+
+.WhyLycaUSA_container_box__Nhyx_ {
+    height: -moz-fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0!important
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_container_box__Nhyx_ {
+        display:flex!important;
+        width: 100%;
+        max-width: 100%
+    }
+}
+
+.WhyLycaUSA_container_box__Nhyx_>p:nth-child(2) {
+    margin: 0;
+    text-align: center;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 18px;
+    color: #344054;
+    line-height: 24px
+}
+
+.WhyLycaUSA_container_box__Nhyx_>p:nth-child(2) a {
+    color: #344054;
+    text-decoration: none
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_container_box__Nhyx_>p:nth-child(2) {
+        font-size:.875rem;
+        line-height: 18px
+    }
+}
+
+.WhyLycaUSA_container_box__Nhyx_>p:nth-child(2) strong {
+    font-family: GTEestiLCDisplayMedium;
+    font-weight: 600
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_container_box__Nhyx_>p:nth-child(2) strong {
+        font-size:1rem
+    }
+}
+
+.WhyLycaUSA_container_box__Nhyx_>p:nth-child(3) {
+    margin: 0;
+    text-align: center;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 1rem;
+    color: #667085;
+    line-height: 24px
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_container_box__Nhyx_>p:nth-child(3) {
+        font-size:.875rem;
+        line-height: 21px
+    }
+}
+
+.WhyLycaUSA_container_box__Nhyx_>p:nth-child(3) strong {
+    color: #344054;
+    font-size: 1.125rem;
+    font-family: GTEestiLCDisplayMedium;
+    font-weight: 600
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_container_box__Nhyx_>p:nth-child(3) strong {
+        font-size:1rem
+    }
+}
+
+.WhyLycaUSA_container_box__Nhyx_ img {
+    width: 102px;
+    height: 102px
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_container_box__Nhyx_ img {
+        width:83px;
+        height: 83px
+    }
+}
+
+.WhyLycaUSA_ctaBtnContainer__SomKl {
+    display: flex;
+    justify-content: center
+}
+
+.WhyLycaUSA_ctaBtnContainer__SomKl .WhyLycaUSA_ctaBtnSection__Rt6Yx {
+    background-color: #08dc7d;
+    border-radius: 4px;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 88px;
+    color: #344054;
+    font-size: 20px;
+    font-family: GTEestiLCDisplayMedium;
+    margin-bottom: 4rem
+}
+
+@media only screen and (max-width: 768px) {
+    .WhyLycaUSA_ctaBtnContainer__SomKl .WhyLycaUSA_ctaBtnSection__Rt6Yx {
+        margin:2rem 0
+    }
+}
+
+.WhyLycaUSA_ctaBtnContainer__SomKl .WhyLycaUSA_ctaBtnSection__Rt6Yx p {
+    margin: 0
+}

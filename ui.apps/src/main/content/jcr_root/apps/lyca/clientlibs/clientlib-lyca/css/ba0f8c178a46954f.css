@@ -1,0 +1,323 @@
+.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK {
+    height: -moz-fit-content;
+    height: fit-content;
+    width: 80%;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 0 79px;
+    row-gap: 5px;
+    max-width: 1078px;
+    margin: auto
+}
+
+.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK p a {
+    color: #fff;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 500;
+    font-size: 22px;
+    text-decoration: none;
+    text-shadow: 0 1px #000
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_main_div__bIiLK p a {
+        font-size:.875rem
+    }
+
+    .ChooseSimOnlyPlanOneByTwo_main_div__bIiLK {
+        padding: 176px 10px 33px 16px;
+        width: 100%
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK h1,.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK h2 {
+    margin: 0;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 48px;
+    color: #384c72;
+    line-height: 40.68px
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_main_div__bIiLK h1,.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK h2 {
+        font-size:1.5rem;
+        line-height: 27.84px;
+        text-align: center
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK p {
+    margin: 0;
+    font-family: GTEestiLCDisplayLight;
+    font-size: 16px;
+    color: #667085;
+    line-height: 32.56px;
+    display: flex;
+    align-items: center
+}
+
+.ChooseSimOnlyPlanOneByTwo_main_div__bIiLK p img {
+    width: 1.5rem;
+    height: 14px;
+    margin-left: 16px;
+    margin-top: 4px
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_main_div__bIiLK p {
+        font-size:.875rem;
+        text-align: center;
+        line-height: 16.24px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab_container__dAZQ4 {
+    width: 100%;
+    height: -moz-fit-content;
+    height: fit-content;
+    display: grid;
+    flex-direction: row;
+    justify-content: center;
+    grid-template-columns: 48% 48%;
+    grid-template-rows: 1fr 1fr;
+    grid-column-gap: 23px;
+    column-gap: 23px;
+    grid-row-gap: 23px;
+    row-gap: 23px;
+    margin-top: 32px
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab_container__dAZQ4 {
+        display:flex;
+        flex-direction: column;
+        row-gap: 15px;
+        align-items: center;
+        margin-top: 32px;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n {
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 47px 28px
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n {
+        padding:9px 11px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n:first-child {
+    grid-area: 1/1/span 2/span 1;
+    min-height: 41.25rem
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n:first-child {
+        grid-area:1/1;
+        height: unset;
+        min-height: 25.188rem
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n:nth-child(2) {
+    grid-area: 1/2;
+    height: 20.125rem
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n:nth-child(2) {
+        grid-area:2/1;
+        height: unset;
+        height: .25vw
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n:nth-child(3) {
+    grid-area: 2/2;
+    height: 20.09rem
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n:nth-child(3) {
+        grid-area:3/1;
+        height: unset;
+        height: .25vw
+    }
+
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n {
+        width: 100%;
+        min-height: 200px;
+        min-width: 0
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 3px;
+    padding-left: 12px
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h1,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h2 {
+    color: #fff;
+    font-family: GTEestiLCDisplayMedium;
+    font-weight: 500;
+    font-size: 36px;
+    text-decoration: none
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 a a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h1 a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h2 a {
+    color: #fff;
+    font-family: GTEestiLCDisplayMedium;
+    font-weight: 500;
+    font-size: 36px;
+    text-decoration: none;
+    text-shadow: 0 1px #000
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 a a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h1,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h1 a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h2,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 h2 a {
+        font-size:22px;
+        line-height: normal
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 p a {
+    color: #fff;
+    font-family: GTEestiLCDisplayLight;
+    font-weight: 500;
+    font-size: 22px;
+    text-decoration: none
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 p a {
+        font-size:14px
+    }
+
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 p {
+        font-size: .875rem
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 p span {
+    display: flex;
+    align-items: center
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 p span img {
+    margin-left: 75px
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_heading__J6Ap1 p span img {
+        margin-left:50px;
+        height: 10px;
+        width: 18px
+    }
+
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF {
+        margin-top: 10px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L {
+    width: 100%;
+    border-bottom: 1px solid #98a2b3
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L:last-child {
+    border-bottom: none
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd {
+    margin: 5px auto 14px;
+    padding: 0 12px 12px
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd {
+        margin:7px auto 8px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h1,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h2 {
+    color: #fff;
+    font-size: 36px
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h1 a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h2 a {
+    color: #fff;
+    font-family: GTEestiLCDisplayMedium;
+    font-weight: 500;
+    font-size: 36px;
+    text-decoration: none
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h1,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h1 a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h2,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd h2 a {
+        font-size:20px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd p {
+    color: #fff;
+    font-size: 22px;
+    font-family: GTEestiLCDisplayLight
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd a,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd p {
+        font-size:12px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd a span,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd p span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+@media only screen and (max-width: 768px) {
+    .ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd a span img,.ChooseSimOnlyPlanOneByTwo_tab__1dF_n .ChooseSimOnlyPlanOneByTwo_tab_container_box__FTrXF .ChooseSimOnlyPlanOneByTwo_tab_container_content_box__YsQ7L .ChooseSimOnlyPlanOneByTwo_tab_container_content__b_zfd p span img {
+        height:8px;
+        width: 15px
+    }
+}
+
+.ChooseSimOnlyPlanOneByTwo_flex_column__VuFY1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: -webkit-fill-available
+}
+
+.ChooseSimOnlyPlanOneByTwo_hover_container__FwOHP {
+    padding-top: 4px;
+    transition: background-color .4s ease;
+    border-radius: 5px
+}
+
+.ChooseSimOnlyPlanOneByTwo_hover_container__FwOHP:hover {
+    background-color: rgba(195,200,207,.5);
+    border-radius: 5px
+}
+
+@media(max-width: 1200px) {
+    .ChooseSimOnlyPlanOneByTwo_tab_container__dAZQ4 {
+        flex-direction:column;
+        row-gap: 15px;
+        align-items: center;
+        margin-top: 32px
+    }
+}

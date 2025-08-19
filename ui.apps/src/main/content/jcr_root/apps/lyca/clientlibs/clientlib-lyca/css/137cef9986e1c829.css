@@ -1,0 +1,1365 @@
+.TermsAndConditions_formContainer__jTDw_ {
+    background-color: #fff;
+    padding: 32px 68px 28px;
+    width: 680px;
+    margin-bottom: 0
+}
+
+@media only screen and (max-width: 768px) {
+    .TermsAndConditions_formContainer__jTDw_ {
+        width:100%;
+        padding: 20px;
+        margin-bottom: 30px
+    }
+}
+
+@media(max-width: 300px) {
+    .TermsAndConditions_formContainer__jTDw_ {
+        width:280px
+    }
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_textHead__Fg_qw {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_entryWrapper__icYrl {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 4px
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyle__41K_0 {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular;
+    margin-left: 10px
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyle__41K_0 .TermsAndConditions_nestedSpan__Tchq4,.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyle__41K_0 .TermsAndConditions_nestedSpan__Tchq4 a {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyle__41K_0 .TermsAndConditions_hidden__10AWS {
+    visibility: hidden
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyleCvm__iJAZN {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyleCvm__iJAZN .TermsAndConditions_nestedSpan__Tchq4 {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyleCvm__iJAZN .TermsAndConditions_hidden__10AWS {
+    visibility: hidden
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_labelStyle__41K_0>.TermsAndConditions_nestedSpan__Tchq4 {
+    margin-left: 0
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_recievEmailStyle__Hm8lu {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    pointer-events: none;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_recievEmailStyle__Hm8lu .TermsAndConditions_nestedSpan__Tchq4 {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_complaintsMsgStyle__Rjtwl {
+    margin-left: 6px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    pointer-events: none;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_complaintsMsgStyle__Rjtwl .TermsAndConditions_nestedSpan__Tchq4 {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_buttonWraper__Z2hHa {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_hotSIMWraper__zdNST {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_hotSimTermsStyle__a1wAL {
+    margin: 0 6px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    pointer-events: none;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_hotSimTermsStyle__a1wAL .TermsAndConditions_nestedSpan__Tchq4 {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_nestedSpanCvm__z6ZO2 {
+    color: #2c68d8;
+    cursor: pointer;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17px
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_buttonStyle__2oeZ1 {
+    width: calc(100% - 5px);
+    height: 50px;
+    background-color: #08dc7d;
+    text-transform: none;
+    font-size: 1rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.TermsAndConditions_formContainer__jTDw_ .TermsAndConditions_buttonStyle__2oeZ1.TermsAndConditions_disabledButton__vHUfi {
+    background-color: #ddd!important
+}
+
+.ManageAccount_main_container__aV6mv {
+    padding: 26px 0 45px;
+    gap: 15px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv {
+        padding:0 19px 0 20px;
+        margin-bottom: 30px
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_userEdit__RQj6P {
+    cursor: pointer
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_userEdit__RQj6P {
+        margin-left:14px
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_main_container_heading__OQFsH {
+    font: normal normal 500 28px/32.48px GTEestiLCDisplayMedium;
+    color: #344054;
+    margin-bottom: 29px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_main_container_heading__OQFsH {
+        display:block;
+        font: normal normal 500 20px/23.2px GTEestiLCDisplayMedium;
+        color: #344054;
+        margin-top: 27px;
+        margin-bottom: 18px
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs {
+    background-color: rgba(251,253,255,.87);
+    width: 100%;
+    height: auto;
+    box-shadow: 0 4px 4px 0 rgba(0,0,0,.25);
+    border: 1px solid #f1f1f1;
+    margin-bottom: 1px;
+    padding: 25px 24px 55px;
+    border-radius: 4px 4px 0 0
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs {
+        padding:20px 27px 37px 20px
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_header___4g3u {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_header___4g3u .ManageAccount_userName__ZthcR {
+    font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+    color: #344054;
+    margin-right: 4px
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn {
+    padding: 29px 4px 0 8px;
+    display: flex;
+    justify-content: space-between
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn {
+        padding:30px 4px 0 0;
+        flex-direction: column
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx {
+        width:100%
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor {
+    display: flex
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_userMobileNumber__gSd5o {
+    font: normal normal 700 20px/23.2px GTEestiLCDisplayBold;
+    color: #344054;
+    margin-right: 13px
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_userType__BDMoG {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 21px;
+    font: normal normal 12px/14.06px GTEestiLCDisplayBold;
+    background: #2c68d8;
+    color: #fff;
+    border-radius: 40px;
+    padding: 0 8px 0 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_userType__BDMoG {
+        margin-left:0
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_addEmail__s6EtT {
+    font: normal normal 14px/16.41px GTEestiLCDisplayMedium;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_fieldName___LVlV {
+    font: normal normal 400 14px/16.24px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_dflex__1VS7T,.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_info__3xYIx .ManageAccount_card_user_info_mobile_container__dReor .ManageAccount_fieldName___LVlV .ManageAccount_dflex__1VS7T {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 {
+    display: flex;
+    align-items: flex-start;
+    width: 40%;
+    flex-direction: column
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 {
+        width:100%;
+        margin-top: 25px
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 .ManageAccount_iconContainer__S7QQC {
+    display: flex
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 .ManageAccount_fieldNameContainer__jle3h {
+    font: normal normal 16px/20px GTEestiLCDisplayMedium;
+    color: #667085;
+    margin-left: 1rem
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 .ManageAccount_fieldNameContainer__jle3h .ManageAccount_fieldName___LVlV {
+    font: normal normal 400 14px/16.24px GTEestiLCDisplayRegular;
+    color: #667085;
+    gap: 18px
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 .ManageAccount_pukCodeContainer__NZcWm {
+    display: flex;
+    align-items: center;
+    margin-top: 10px
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 .ManageAccount_pukCodeContainer__NZcWm .ManageAccount_puk_code_label__jzqCo {
+    font: normal normal 400 14px/16px GTEestiLCDisplayRegular;
+    color: #667085;
+    margin-right: 8px;
+    margin-left: 1rem
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_card_user_details__2D1rn .ManageAccount_card_user_address__2RL_4 .ManageAccount_pukCodeContainer__NZcWm .ManageAccount_puk_code_value__cLL7K {
+    font: normal normal 400 14px/16px GTEestiLCDisplayRegular;
+    color: #000;
+    font-weight: 700
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card_user__Opjhs .ManageAccount_divider__WfiwG {
+    margin-top: 19px;
+    border: 1px solid #bec6d5
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 {
+    background-color: rgba(251,253,255,.87);
+    width: 100%;
+    height: 60px;
+    box-shadow: 0 4px 4px 0 rgba(0,0,0,.25);
+    border: 1px solid rgba(0,0,0,0);
+    margin-bottom: 1px;
+    padding: 21px 19px 20px 24px;
+    border-radius: 0
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 {
+        height:auto
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 .ManageAccount_card_container__fUz4P {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    cursor: pointer
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 .ManageAccount_card_container__fUz4P .ManageAccount_card_container_heading__cNyUr {
+    width: 60%;
+    color: #344054;
+    font: normal normal 400 1rem/18.56px GTEestiLCDisplayRegular;
+    display: flex;
+    gap: 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 .ManageAccount_card_container__fUz4P .ManageAccount_card_container_heading__cNyUr {
+        width:85%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start
+    }
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 .ManageAccount_card_container__fUz4P .ManageAccount_card_container_heading__cNyUr .ManageAccount_card_image_container__Sw_VX {
+    width: 5%
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 .ManageAccount_card_container__fUz4P .ManageAccount_card_container_arrow__rkm__ {
+    display: flex;
+    align-items: center;
+    gap: 27px
+}
+
+.ManageAccount_main_container__aV6mv .ManageAccount_card__bx6x6 .ManageAccount_card_container__fUz4P .ManageAccount_card_container_arrow__rkm__ .ManageAccount_languageName__mOBod {
+    font: normal normal 400 18px/20.88px GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.ManageAccount_modalWrapper__bDGdm {
+    padding: 52px 35px 106px 45px;
+    min-width: 500px;
+    min-height: 447px;
+    border-radius: 8px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm {
+        padding:64px 29px 38px 26px;
+        min-width: 390px;
+        min-height: 365px
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_closeHeader__rZ0Wy {
+    display: flex;
+    justify-content: center
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_closeHeader__rZ0Wy button {
+    position: absolute;
+    right: 20px;
+    top: -32px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm .ManageAccount_closeHeader__rZ0Wy button {
+        right:10px
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_title__XppTZ {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 27.84px;
+    color: #38445d
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm .ManageAccount_title__XppTZ {
+        font-family:GTEestiLCDisplayRegular;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 27.84px;
+        color: #38445d
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_subTitle__g3gLl {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 20.88px;
+    color: #38445d;
+    margin-top: 34px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm .ManageAccount_subTitle__g3gLl {
+        font-family:GTEestiLCDisplayRegular;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 16.24px;
+        color: #38445d
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_messageBox__YXfa2 {
+    min-width: 420px;
+    min-height: 103px;
+    padding: 20px;
+    border-radius: 4px;
+    background-color: #fbeeee;
+    margin-top: 9px;
+    margin-bottom: 7px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm .ManageAccount_messageBox__YXfa2 {
+        min-width:335px;
+        min-height: 82px;
+        margin-top: 5px
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_messageBox__YXfa2 ul {
+    margin: 0;
+    padding-bottom: 0
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_messageBox__YXfa2 li {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 20.88px;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm .ManageAccount_messageBox__YXfa2 li {
+        font-family:GTEestiLCDisplayRegular;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 13.92px
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm .ManageAccount_contactCustomercare__Nu_DY {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 18.56px;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm .ManageAccount_contactCustomercare__Nu_DY {
+        font-family:GTEestiLCDisplayRegular;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 16.24px
+    }
+}
+
+.ManageAccount_modalWrapper__bDGdm img {
+    margin-bottom: 8px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_modalWrapper__bDGdm img {
+        margin-bottom:22px
+    }
+}
+
+.ManageAccount_viewPukBtn__3X3Lk {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 21px;
+    font: normal normal 12px/14.06px GTEestiLCDisplayBold;
+    background: #2c68d8;
+    color: #fff;
+    border-radius: 40px;
+    padding: 0 8px 0 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_viewPukBtn__3X3Lk {
+        margin-left:0
+    }
+}
+
+.ManageAccount_success_drawer__GlxcA .MuiPaper-root {
+    border-top-left-radius: .25rem;
+    border-top-right-radius: .25rem;
+    overflow-y: inherit
+}
+
+.ManageAccount_container__diykG {
+    padding: 70px 92px 60px;
+    min-height: 85vh;
+    margin: auto;
+    background-color: #fff;
+    border-radius: .5rem;
+    width: 550px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_container__diykG {
+        width:100%;
+        padding: 100px 35px 103px;
+        min-height: 30.7rem
+    }
+}
+
+.ManageAccount_container__diykG .ManageAccount_header__b_Edg button {
+    position: absolute;
+    right: 29px;
+    top: -2.188rem
+}
+
+.ManageAccount_container__diykG .ManageAccount_modal_header__JcPDV {
+    font: normal normal 500 24px/17px GTEestiLCDisplayMedium;
+    color: #344054;
+    text-align: center;
+    margin-bottom: 56px
+}
+
+@media only screen and (max-width: 768px) {
+    .ManageAccount_container__diykG .ManageAccount_modal_header__JcPDV {
+        margin-bottom:27.5px
+    }
+}
+
+.ManageAccount_container__diykG .ManageAccount_confirmBtn__1T8WN {
+    width: 100%;
+    background-color: #08dc7d;
+    color: #344054;
+    font: normal normal 500 1rem/18.56px GTEestiLCDisplayMedium;
+    text-transform: none;
+    height: 50px
+}
+
+.ManageAccount_container__diykG .ManageAccount_confirmBtn__1T8WN:disabled {
+    background: #bec6d5;
+    pointer-events: all;
+    cursor: not-allowed;
+    color: #667085
+}
+
+.ManageAccount_addressSec__PvUcM {
+    display: flex
+}
+
+.NotificationPreference_main_container__3wuVj {
+    padding: 29px 0 45px;
+    gap: 15px
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj {
+        padding:0 19px 0 20px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_heading__JAU5h {
+    display: none
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_heading__JAU5h {
+        display:block;
+        font: normal normal 500 20px/23.2px GTEestiLCDisplayMedium;
+        color: #344054;
+        margin-top: 27px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd {
+    padding: 40px 73px 98px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 4px 0 rgba(0,0,0,.15)
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd {
+        padding:29px 18px 20px 20px;
+        background-color: #fbfdff;
+        box-shadow: 0 0 10px 0 rgba(52,64,84,.2);
+        margin-top: 18px;
+        margin-bottom: 30px
+    }
+
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_action_container___oV3O .NotificationPreference_action_header__8NC1z {
+        font: normal normal 500 18px/17px GTEestiLCDisplayMedium;
+        color: #344054;
+        margin-top: 22px;
+        margin-bottom: 10px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_container__ylbwH {
+    display: flex;
+    align-items: center;
+    gap: 14px
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_container__ylbwH {
+        align-items:flex-start
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_container__ylbwH .NotificationPreference_back_btn__H86Kt {
+    cursor: pointer
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_container__ylbwH .NotificationPreference_heading__6Hf9V {
+    font: normal normal 400 28px/32.48px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_container__ylbwH .NotificationPreference_heading__6Hf9V {
+        font:normal normal 400 26px/30.16px GTEestiLCDisplayRegular
+    }
+
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_container__ylbwH .NotificationPreference_heading__6Hf9V .NotificationPreference_viewPrivacy__vhiGU {
+        cursor: pointer;
+        font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+        color: #2c68d8
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_name__FqfA4 {
+    margin: 47px 0 48px;
+    font: normal normal 400 28px/17px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_name__FqfA4 {
+        margin:22px 0 24px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_heading_name_lyca__xGvjf {
+    margin: 0 0 12px;
+    font: normal normal 500 16px/18.56px GTEestiLCDisplayMedium;
+    color: #344054
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_lyca_action__Q40__ {
+    height: auto;
+    background-color: #fafbff;
+    border: 1px solid #bec6d5;
+    padding: 20px 25px 28px 26px
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_lyca_action__Q40__ .NotificationPreference_field_name__ULY5v {
+    font: normal normal 500 16px/18.56px GTEestiLCDisplayRegular;
+    color: #667085;
+    width: 90%
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_lyca_action__Q40__ .NotificationPreference_lyca_action_item__lBAGk .NotificationPreference_heading_name_lyca__xGvjf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_main_container_child__z0xBd .NotificationPreference_lyca_action__Q40__ .NotificationPreference_lyca_action_item__lBAGk .NotificationPreference_heading_name_lyca__xGvjf {
+        align-items:flex-start
+    }
+
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_action_item_container__uY4Lt {
+        display: flex;
+        flex-direction: column;
+        gap: 8px
+    }
+
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_action_item_container__uY4Lt .NotificationPreference_action_item__9bcp9 {
+        height: auto;
+        border: 1px solid #cdcdcd;
+        padding: 1rem 10px 1rem 1rem;
+        display: flex;
+        justify-content: space-between
+    }
+
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_action_item_container__uY4Lt .NotificationPreference_action_item__9bcp9 .NotificationPreference_item__9HYbO {
+        font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+        color: #344054;
+        width: 87%
+    }
+
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_privacy_preferences_container__ms_8_ .NotificationPreference_privacy_preferences_heading__dWTyG {
+        font: normal normal 400 28px/17px GTEestiLCDisplayRegular;
+        color: #667085;
+        margin: 40px 0 24px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_toggle__haBv3 .NotificationPreference_terms_condition_toggle_section__fp6sG {
+    margin: 56px 0 26px;
+    display: flex;
+    align-items: center;
+    gap: 14px
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_toggle__haBv3 .NotificationPreference_terms_condition_toggle_section__fp6sG {
+        align-items:flex-start;
+        margin: 23px 0 22px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_toggle__haBv3 .NotificationPreference_terms_condition_toggle_section__fp6sG .NotificationPreference_terms_condition_text__MGcly {
+    font: normal normal 400 1rem/18.75px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_toggle__haBv3 .NotificationPreference_terms_condition_toggle_section__fp6sG .NotificationPreference_terms_condition_link__b_YP3 {
+    font: normal normal 400 1rem/18.75px GTEestiLCDisplayRegular;
+    color: #2c68d8;
+    text-decoration: underline;
+    cursor: pointer
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_submit__c_mOB .NotificationPreference_terms_condition_submit_btn__Kz2GL {
+    width: 100%;
+    height: 50px;
+    background: #08dc7d;
+    text-align: center;
+    text-transform: none;
+    font: normal normal 500 20px/23.2px GTEestiLCDisplayMedium;
+    color: #344054;
+    border-radius: 4px;
+    box-shadow: none;
+    padding: 9px 0
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_submit__c_mOB .NotificationPreference_terms_condition_submit_btn__Kz2GL {
+        padding:unset;
+        margin-bottom: 30px
+    }
+}
+
+.NotificationPreference_main_container__3wuVj .NotificationPreference_terms_condition_section__n4XG2 .NotificationPreference_terms_condition_submit__c_mOB .NotificationPreference_terms_condition_submit_btn__Kz2GL:disabled {
+    background: rgba(8,220,125,.5);
+    pointer-events: all;
+    cursor: not-allowed
+}
+
+.NotificationPreference_close_icon__H05HT button {
+    position: absolute;
+    right: 20px;
+    top: -35px;
+    z-index: 1
+}
+
+.NotificationPreference_success__kPb1C {
+    width: 550px;
+    height: 47vh
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_success__kPb1C {
+        width:unset;
+        height: unset
+    }
+}
+
+.NotificationPreference_success__kPb1C .NotificationPreference_success_container__HDeqC {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    align-items: center;
+    color: #344054;
+    text-align: center;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 30px;
+    line-height: 35px;
+    letter-spacing: .3px;
+    margin-top: 93px
+}
+
+@media only screen and (max-width: 768px) {
+    .NotificationPreference_success__kPb1C .NotificationPreference_success_container__HDeqC {
+        gap:20px;
+        font-size: 24px;
+        line-height: 28px;
+        margin-top: 0;
+        height: 25rem;
+        justify-content: center
+    }
+}
+
+.NotificationPreference_success__kPb1C .NotificationPreference_success_container__HDeqC .NotificationPreference_success_msg__lmkYq {
+    font: normal normal 500 24px/27.84px GTEestiLCDisplayMedium;
+    color: #344054;
+    width: 80%;
+    margin-top: 0!important;
+    line-height: 40px
+}
+
+.NotificationPreference_success__kPb1C .NotificationPreference_success_container__HDeqC .NotificationPreference_success_msg__lmkYq .NotificationPreference_success_msg_span__Mm_eh {
+    font: normal normal 500 24px/17px GTEestiLCDisplayMedium;
+    color: #344054;
+    word-break: break-word;
+    width: 100%;
+    display: block
+}
+
+.NotificationPreference_success__kPb1C .NotificationPreference_success_container__HDeqC .NotificationPreference_flash_msg__QS_LO {
+    font: normal normal 400 16px/17px GTEestiLCDisplayRegular;
+    color: #344054;
+    margin-top: 26px
+}
+
+.NotificationPreference_viewDetails__Ey4im [class*=T_CPopUp_t_and_c_container] {
+    width: 550px!important
+}
+
+.ThingsToknow_switch_faq__4qiuu {
+    background-color: #f5faff;
+    padding: 1.5rem;
+    border-radius: 4px
+}
+
+@media only screen and (max-width: 768px) {
+    .ThingsToknow_switch_faq__4qiuu {
+        padding:16px;
+        width: 100%
+    }
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] [class~=heading] {
+    font: normal normal 500 20px/23.2px GTEestiLCDisplayMedium;
+    color: #344054;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 24px
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] [class~=heading] strong {
+    font: normal normal 500 20px/23.2px GTEestiLCDisplayMedium;
+    color: #344054;
+    text-align: center!important;
+    margin-top: 0;
+    margin-bottom: 24px
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] [class~=subheading] {
+    font: normal normal 500 20px/23.2px GTEestiLCDisplayMedium;
+    color: #344054;
+    margin-top: 0;
+    margin-bottom: 12px
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] [class~=subheading] strong {
+    font: normal normal 500 16px/18.56px GTEestiLCDisplayMedium;
+    color: #344054;
+    margin-top: 0;
+    margin-bottom: 12px
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] [class~=needhelp] {
+    font: normal normal 400 14px/16.24px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] [class~=needhelp] a {
+    text-decoration: none;
+    color: #2c68d8
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] ul {
+    padding-left: 0;
+    margin-bottom: 0;
+    margin-top: 0
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] ul li {
+    margin-bottom: 8px;
+    font: normal normal 400 16px/20px GTEestiLCDisplayRegular;
+    color: #667085;
+    list-style: none;
+    text-indent: -9.5px;
+    padding-left: 26px
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] ul li strong {
+    font: normal normal 500 14px/20px GTEestiLCDisplayMedium;
+    color: #667085
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] ul li:last-child {
+    margin-bottom: 24px
+}
+
+.ThingsToknow_switch_faq__4qiuu [class~=things_to_know] ul li:before {
+    color: #667085;
+    font-size: 1rem;
+    content: "•";
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 10px;
+    margin-top: 1px;
+    vertical-align: top
+}
+
+.ThingsToknow_switch_faq__4qiuu p:first-of-type {
+    text-align: center;
+    margin-bottom: 24px
+}
+
+.ThingsToknow_switch_faq__4qiuu p:first-of-type strong {
+    font: normal normal 500 20px/30px GTEestiLCDisplayMedium
+}
+
+.ThingsToknow_switch_faq__4qiuu p {
+    margin: 0 0 8px
+}
+
+.ThingsToknow_switch_faq__4qiuu p,.ThingsToknow_switch_faq__4qiuu p strong {
+    font: normal normal 500 18px/20.88px GTEestiLCDisplayMedium;
+    color: #344054
+}
+
+.ThingsToknow_switch_faq__4qiuu ul {
+    padding-left: 0;
+    margin-bottom: 0;
+    margin-top: 22px
+}
+
+.ThingsToknow_switch_faq__4qiuu ul li {
+    margin-bottom: 20px;
+    font: normal normal 400 14px/16.24px GTEestiLCDisplayRegular;
+    color: #667085;
+    list-style: none;
+    text-indent: -14px;
+    padding-left: 26px
+}
+
+.ThingsToknow_switch_faq__4qiuu ul li:last-child {
+    margin-bottom: 0
+}
+
+.ThingsToknow_switch_faq__4qiuu ul li:before {
+    color: #2c68d8;
+    font-size: 2.5rem;
+    content: "•";
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 14px;
+    margin-top: 1px
+}
+
+.ValidateStatus_user_container__CFyvW {
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns {
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+    border-radius: 8px
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_optionText__KpBeT {
+    font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_selectedOptionText__to0Az {
+    font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_selectedOption__X_4Xv {
+    height: 50px;
+    background-color: #eff8ff;
+    border: 1.5px solid #006ae0;
+    border-radius: 4px;
+    padding: 15.5px 16px;
+    display: flex;
+    align-items: "center";
+    justify-content: space-between
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_selectedOption__X_4Xv .ValidateStatus_changeDetails__g8NNE {
+    display: flex;
+    align-items: center;
+    gap: 16px
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_selectedOption__X_4Xv .ValidateStatus_changeDetails__g8NNE .ValidateStatus_changeText__6pn1Q {
+    font: normal normal 400 16px/14px GTEestiLCDisplayRegular;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_optionBox__lugeI {
+    min-height: 50px;
+    width: 100%;
+    padding: 15.5px 16px;
+    background-color: #fafbff;
+    border: 1px solid #d0d5dd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_optionBox__lugeI:first-of-type {
+    border-radius: 4px 4px 0 0
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_optionBox__lugeI:last-of-type {
+    border-radius: 0 0 4px 4px;
+    border-top: none
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_port_heading__zU0lL {
+    font: normal normal 500 20px/25px GTEestiLCDisplayMedium;
+    color: #344054;
+    margin-bottom: 12px
+}
+
+.ValidateStatus_user_container__CFyvW .ValidateStatus_status_container___e4ns .ValidateStatus_transfer__Np7vA {
+    font: normal normal 400 1rem/18.56px GTEestiLCDisplayRegular;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.ValidateStatus_switch_container__GVK2w {
+    background-color: #f0f1ff;
+    height: auto;
+    display: flex;
+    justify-content: center
+}
+
+.ValidateStatus_switch_container__GVK2w .ValidateStatus_switch_card_container__uWKK7 {
+    width: 680px;
+    height: 690px;
+    background-color: #fff;
+    margin: 64px 0;
+    border-radius: 8px;
+    padding: 40px 69.43px 40.57px 70px
+}
+
+.ValidateStatus_field_info__d6QUk {
+    font: normal normal 500 14px/16.24px GTEestiLCDisplayRegular;
+    color: #bec6d5;
+    margin-top: 8px
+}
+
+.ValidateStatus_btn_container__eAOQe {
+    width: 100%
+}
+
+.ValidateStatus_btn_container__eAOQe .ValidateStatus_go_back__Ylo5E {
+    width: 100%;
+    height: 46px;
+    background: #08dc7d;
+    text-align: center;
+    text-transform: none;
+    font: normal normal 400 16px/14px GTEestiLCDisplayRegular;
+    color: #344054;
+    border-radius: 4px;
+    box-shadow: none
+}
+
+.ValidateStatus_btn_container__eAOQe .ValidateStatus_go_back__Ylo5E:disabled {
+    background: #bec6d5;
+    pointer-events: all;
+    cursor: not-allowed;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_btn_container__eAOQe .ValidateStatus_go_back__Ylo5E {
+        width:100%;
+        padding: unset
+    }
+}
+
+.ValidateStatus_warning_container__nSdP5 {
+    background-color: #f0f1ff;
+    height: auto;
+    display: flex;
+    justify-content: center
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_warning_container__nSdP5 {
+        width:100%;
+        height: 446px;
+        padding: 0 24px
+    }
+}
+
+.ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm {
+    text-align: center;
+    width: 500px;
+    height: 396px;
+    background-color: #fff;
+    margin: 64px 0;
+    border-radius: 8px;
+    padding: 64px 76px
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm {
+        width:100%;
+        height: 446px;
+        padding: 48px 36px;
+        margin: 48px 0
+    }
+}
+
+.ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm .ValidateStatus_warning_heading__aZJBj {
+    font: normal normal 500 24px/27.84px GTEestiLCDisplayMedium;
+    color: #344054;
+    margin-top: 24px;
+    margin-bottom: 8px
+}
+
+.ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm .ValidateStatus_warning_msg__X6NPI {
+    font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+    color: #667085;
+    margin-bottom: 40px
+}
+
+.ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm .ValidateStatus_btn_container__eAOQe {
+    width: 100%
+}
+
+.ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm .ValidateStatus_btn_container__eAOQe .ValidateStatus_go_back__Ylo5E {
+    width: 100%;
+    height: 46px;
+    background: #08dc7d;
+    text-align: center;
+    text-transform: none;
+    font: normal normal 400 16px/18.56px GTEestiLCDisplayRegular;
+    color: #344054;
+    border-radius: 4px;
+    box-shadow: none
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_warning_container__nSdP5 .ValidateStatus_warning_card_container__hrCpm .ValidateStatus_btn_container__eAOQe .ValidateStatus_go_back__Ylo5E {
+        width:100%;
+        padding: unset
+    }
+}
+
+.ValidateStatus_things_to_know__ICh7q {
+    background-color: #f5faff;
+    padding: 1.5rem;
+    border-radius: 4px
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_things_to_know__ICh7q {
+        padding:20px 16px;
+        width: 100%
+    }
+}
+
+.ValidateStatus_things_to_know__ICh7q p {
+    margin: 0
+}
+
+.ValidateStatus_things_to_know__ICh7q p,.ValidateStatus_things_to_know__ICh7q p strong {
+    font: normal normal 500 18px/20.88px GTEestiLCDisplayMedium;
+    color: #344054
+}
+
+.ValidateStatus_things_to_know__ICh7q ul {
+    padding-left: 0
+}
+
+.ValidateStatus_things_to_know__ICh7q ul li {
+    margin-bottom: 20px;
+    font: normal normal 400 14px/16.24px GTEestiLCDisplayRegular;
+    color: #667085;
+    list-style: none;
+    text-indent: -14px;
+    padding-left: 26px
+}
+
+.ValidateStatus_things_to_know__ICh7q ul li:before {
+    color: #2c68d8;
+    font-size: 2.5rem;
+    content: "•";
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 14px;
+    margin-top: 1px
+}
+
+.ValidateStatus_dottedline__DUGuX {
+    border-top: 1.5px dashed #d0d5dd;
+    width: 100%;
+    margin: 24px 0 0;
+    background-color: rgba(0,0,0,0)
+}
+
+.ValidateStatus_prefNumberContainer__jcU8s {
+    display: block;
+    justify-content: flex-start;
+    margin-top: 24px
+}
+
+.ValidateStatus_prefNumberText__zmki5 {
+    font: normal normal 500 20px/30px GTEestiLCDisplayMedium;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_prefNumberText__zmki5 {
+        font:normal normal 500 18px/24px GTEestiLCDisplayMedium
+    }
+}
+
+.ValidateStatus_prefNumberDescText__zWEvV {
+    font: normal normal 400 16px/20px GTEestiLCDisplayRegular;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_prefNumberDescText__zWEvV {
+        font:normal normal 400 14px/20px GTEestiLCDisplayRegular
+    }
+}
+
+.ValidateStatus_brindOldLycaFormTitle__3KToi {
+    font: normal normal 500 20px/30px GTEestiLCDisplayMedium;
+    color: #344054;
+    margin-top: 24px;
+    margin-bottom: 12px
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_brindOldLycaFormTitle__3KToi {
+        font:normal normal 500 16px/24px GTEestiLCDisplayMedium
+    }
+}
+
+.ValidateStatus_portInAvailability__AryoI {
+    display: flex;
+    justify-content: flex-start;
+    gap: 12px;
+    background-color: #faf1d2;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-top: 12px
+}
+
+.ValidateStatus_portInAvailability__AryoI span {
+    font: normal normal 400 1rem/20px GTEestiLCDisplayRegular;
+    cursor: pointer;
+    color: #344054
+}
+
+.ValidateStatus_portInAvailability__AryoI span p {
+    margin: 0
+}
+
+.ValidateStatus_portInAvailability__AryoI span a {
+    color: #2c68d8;
+    text-decoration: none
+}
+
+@media only screen and (max-width: 768px) {
+    .ValidateStatus_portInAvailability__AryoI span {
+        font-size:14px
+    }
+}

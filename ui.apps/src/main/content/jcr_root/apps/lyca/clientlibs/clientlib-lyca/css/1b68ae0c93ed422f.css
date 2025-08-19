@@ -1,0 +1,108 @@
+.EmailLeadCaptuare_main_container__jNey1 {
+    background: #eff8ff;
+    padding: 40px 0
+}
+
+@media only screen and (max-width: 768px) {
+    .EmailLeadCaptuare_main_container__jNey1 {
+        padding:24px
+    }
+}
+
+.EmailLeadCaptuare_heading_section__Y6DHf {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #344054;
+    margin-top: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .EmailLeadCaptuare_heading_section__Y6DHf {
+        margin-bottom:20px
+    }
+}
+
+.EmailLeadCaptuare_heading_section__Y6DHf h1,.EmailLeadCaptuare_heading_section__Y6DHf h2 {
+    margin: 0;
+    font-size: 38px;
+    line-height: 40px
+}
+
+@media only screen and (max-width: 768px) {
+    .EmailLeadCaptuare_heading_section__Y6DHf h1,.EmailLeadCaptuare_heading_section__Y6DHf h2 {
+        line-height:32px;
+        font-size: 20px
+    }
+}
+
+.EmailLeadCaptuare_main_div__bchfE {
+    max-width: 800px;
+    margin: 0 auto
+}
+
+.EmailLeadCaptuare_subscribe_button__w064y {
+    white-space: nowrap;
+    background-color: #08dc7d;
+    color: #21254f;
+    font-size: 14px;
+    width: 100%;
+    height: 50px;
+    font-family: GTEestiLCDisplayMedium;
+    border-radius: 4px;
+    text-align: center;
+    border: none;
+    cursor: pointer
+}
+
+.EmailLeadCaptuare_subscribe_button__w064y:hover {
+    background-color: #08dc7d;
+    transition: none
+}
+
+.EmailLeadCaptuare_success_message__aOApF {
+    width: 100%;
+    height: auto;
+    background-color: #eefbf8;
+    font-family: GTEestiLCDisplayRegular;
+    border-radius: 4px;
+    padding: 16px;
+    border-top: 2px solid #28a745;
+    color: #344054;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.EmailLeadCaptuare_success_message__aOApF .EmailLeadCaptuare_success_message_icon__1wrIv {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px
+}
+
+@media only screen and (max-width: 768px) {
+    .EmailLeadCaptuare_success_message__aOApF {
+        font-size:12px;
+        line-height: 18px;
+        padding: 12px
+    }
+}
+
+.EmailLeadCaptuare_success_message__aOApF .EmailLeadCaptuare_imageContainer__U1KoS {
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.EmailLeadCaptuare_success_message__aOApF .EmailLeadCaptuare_messageContainer___NFqd {
+    display: flex
+}
+
+.EmailLeadCaptuare_email_description_section__bBKbX p {
+    font-size: 16px
+}
+
+@media only screen and (max-width: 768px) {
+    .EmailLeadCaptuare_email_description_section__bBKbX p {
+        font-size:14px
+    }
+}

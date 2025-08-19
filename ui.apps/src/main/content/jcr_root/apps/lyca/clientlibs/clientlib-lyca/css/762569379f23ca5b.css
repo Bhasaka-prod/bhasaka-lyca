@@ -1,0 +1,266 @@
+.MyLycaMobile_download_app_component__dvZSU {
+    display: flex;
+    justify-content: center;
+    height: 32.85rem;
+    background: #fff;
+    position: relative;
+    background-size: 100%;
+    background-position: 0;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: auto
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU {
+        flex-direction:column;
+        height: auto
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_vectorImages__HKrz1 {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: absolute;
+    flex-wrap: wrap
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_vectorImages__HKrz1 {
+        flex-direction:column;
+        justify-content: flex-start;
+        align-items: flex-start
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_vectorImages__HKrz1 img {
+    height: 199.71px
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_vectorImages__HKrz1 img {
+        width:80px;
+        flex-direction: column;
+        height: 73px
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah {
+    max-width: 1400px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    position: relative
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah {
+        flex-direction:row;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        height: auto;
+        padding: 40px 0
+    }
+
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content_conatiner__kscAv {
+        width: 56%
+    }
+
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 {
+        width: 100%;
+        flex: 0 0 50%;
+        margin: 20px 0;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h1 {
+    font-family: GTEestiLCDisplayBold;
+    color: #344054;
+    font-size: 2.375rem;
+    line-height: 1px;
+    font-weight: 700
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h1 {
+        font-size:18px
+    }
+}
+
+@media(max-width: 300px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h1 {
+        font-size:14px
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h2 {
+        color:#344054;
+        font-size: 18px;
+        font-family: GTEestiLCDisplayBold;
+        margin: 0
+    }
+}
+
+@media(max-width: 300px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h2 {
+        font-size:14px
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h5 {
+    font-family: GTEestiLCDisplayBold;
+    color: #344054;
+    font-size: 2.375rem;
+    line-height: 48px;
+    margin-top: 0;
+    font-weight: 700;
+    margin-bottom: 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h5 {
+        font-size:18px;
+        line-height: 24px;
+        margin-bottom: 5px
+    }
+}
+
+@media(max-width: 300px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 h5 {
+        font-size:14px
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67>p:first-child img {
+        width:20px;
+        height: 20px
+    }
+
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67>p:nth-child(6) img {
+        width: 99px;
+        height: 29px;
+        margin: 0
+    }
+}
+
+@media only screen and (max-width: 768px)and (max-width:768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67>p:nth-child(6) img {
+        width:94px
+    }
+}
+
+@media only screen and (max-width: 768px)and (max-width:300px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67>p:nth-child(6) img {
+        width:75px;
+        height: 26px
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 p {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 1.125rem;
+    line-height: 1.313rem;
+    color: #344054;
+    width: 70%;
+    display: flex;
+    align-items: flex-start
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 p {
+        font-size:.75rem;
+        line-height: .87rem;
+        color: #344054;
+        width: 88%;
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 6px;
+        margin-top: 6px
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 img {
+    margin-right: 18px
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 img {
+        margin-bottom:5px;
+        margin-right: 18px
+    }
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_content__KdJ67 :last-child img {
+    width: 186px;
+    height: 55px
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_imageContainer__s4kuW {
+    width: 32%;
+    height: -webkit-fill-available
+}
+
+.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_imageContainer__s4kuW img {
+    object-fit: contain;
+    height: 32.85rem;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_imageContainer__s4kuW {
+        height:auto
+    }
+
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_imageContainer__s4kuW img {
+        width: 121px;
+        object-fit: contain;
+        margin-left: 10px
+    }
+}
+
+@media only screen and (max-width: 768px)and (max-width:768px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_imageContainer__s4kuW img {
+        width:100%;
+        height: auto;
+        object-fit: unset;
+        margin: auto
+    }
+}
+
+@media only screen and (max-width: 768px)and (min-width:768px)and (max-width:999px) {
+    .MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_downloadContainer__byoah .MyLycaMobile_imageContainer__s4kuW img {
+        width:100%;
+        height: auto;
+        overflow: hidden
+    }
+}
+
+.MyLycaMobile_help_support_node--download_app_component__1K9Nw.MyLycaMobile_download_app_component__dvZSU {
+    background: #f5faff;
+    margin-top: 40px
+}
+
+@media only screen and (max-width: 768px) {
+    .MyLycaMobile_help_support_node--download_app_component__1K9Nw.MyLycaMobile_download_app_component__dvZSU {
+        margin-top:10px
+    }
+
+    .MyLycaMobile_help_support_node--download_app_component__1K9Nw.MyLycaMobile_download_app_component__dvZSU .MyLycaMobile_imageContainer__s4kuW img {
+        display: block;
+        margin-left: 0
+    }
+}

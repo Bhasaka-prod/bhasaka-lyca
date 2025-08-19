@@ -1,0 +1,2450 @@
+.T_CPopUp_t_and_c_container__WiOIX {
+    padding: 81px 0 50px;
+    height: 560px;
+    width: 550px;
+    background-color: #fff
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX {
+        padding-top:46px;
+        border-radius: .5rem;
+        height: 568px;
+        width: 100%
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_header__aXtvs button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_title__mPUb_ h2,.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_title__mPUb_ h3,.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_title__mPUb_ h4,.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_title__mPUb_ p,.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_title__mPUb_ strong {
+    text-align: center;
+    margin: 0;
+    font-size: 24px;
+    line-height: 17px;
+    letter-spacing: 0;
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_dashBoardTitle__eHlCV h1 {
+    font-family: GTEestiLCDisplayMedium;
+    color: #344054;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_dashBoardTitle__eHlCV h1 {
+        font-family:GTEestiLCDisplayMedium;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 17px;
+        letter-spacing: 0;
+        text-align: center
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb {
+    overflow: auto;
+    height: 56vh;
+    scroll-behavior: smooth;
+    padding-right: 40px;
+    margin-top: 27px;
+    margin-right: 21px;
+    margin-left: 48px;
+    --scrollbar-width: 8px;
+    --mask-height: 44px;
+    --mask-image-content: linear-gradient(to bottom,black var(--mask-height),black calc(100% - var(--mask-height)),transparent);
+    padding-bottom: var(--mask-height);
+    --mask-size-content: calc(100% - var(--scrollbar-width)) 100%;
+    --mask-image-scrollbar: linear-gradient(black,black);
+    --mask-size-scrollbar: var(--scrollbar-width) 100%;
+    -webkit-mask-image: var(--mask-image-content),var(--mask-image-scrollbar);
+    mask-image: var(--mask-image-content),var(--mask-image-scrollbar);
+    -webkit-mask-size: var(--mask-size-content),var(--mask-size-scrollbar);
+    mask-size: var(--mask-size-content),var(--mask-size-scrollbar);
+    -webkit-mask-position: 0 0,100% 0;
+    mask-position: 0 0,100% 0;
+    -webkit-mask-repeat: no-repeat,no-repeat;
+    mask-repeat: no-repeat,no-repeat
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb {
+        padding-right:15px;
+        margin-left: 42px;
+        margin-top: 29px;
+        height: 26rem
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb ol {
+    padding-left: 15px
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb ol {
+        padding-left:25px
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb p,.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb strong {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb::-webkit-scrollbar {
+    width: 6px
+}
+
+.T_CPopUp_t_and_c_container__WiOIX .T_CPopUp_content__4zEjb::-webkit-scrollbar-thumb {
+    height: 200px!important;
+    background: #bec6d5;
+    border-radius: 3px
+}
+
+.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl {
+    min-height: 46vh;
+    padding: 4rem 50px 6rem 60px;
+    margin: auto
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl {
+        padding:50px 21px 35px 20px
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_header__aXtvs button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_title__mPUb_ {
+    font-size: 30px;
+    line-height: normal;
+    letter-spacing: 0;
+    font-family: GTEestiLCDisplayBold;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_title__mPUb_ {
+        font-size:25px
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_dashBoardTitle__eHlCV h1 {
+    font-family: GTEestiLCDisplayMedium;
+    color: #344054;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_dashBoardTitle__eHlCV h1 {
+        font-family:GTEestiLCDisplayMedium;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 17px;
+        letter-spacing: 0;
+        text-align: center
+    }
+}
+
+.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_content__4zEjb {
+    overflow: auto;
+    height: 56vh;
+    scroll-behavior: smooth
+}
+
+.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_content__4zEjb p {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 14px;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container__WiOIX.T_CPopUp_isSwap__rqTPl .T_CPopUp_content__4zEjb p {
+        font-size:13px
+    }
+
+    .T_CPopUp_title__mPUb_ {
+        padding: 0 30px;
+        line-height: 30px
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd {
+    min-height: 46vh;
+    padding: 4rem 50px 6rem 60px;
+    margin: auto
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd {
+        padding:50px 21px 35px 20px
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_title__mPUb_,.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_title__mPUb_ p {
+    margin: 0
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb {
+    height: 56vh
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb p {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 14px;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb p {
+        font-size:13px
+    }
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC {
+    padding: 81px 0 50px;
+    height: 560px;
+    width: 550px;
+    background-color: #fff
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_login__FyIPC {
+        padding-top:46px;
+        border-radius: .5rem;
+        height: 568px;
+        width: 100%
+    }
+}
+
+@media only screen and (max-width: 280px) {
+    .T_CPopUp_t_and_c_container_login__FyIPC {
+        height:auto
+    }
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_header__aXtvs button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_title__mPUb_ h3,.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_title__mPUb_ h4,.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_title__mPUb_ p,.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_title__mPUb_ strong {
+    text-align: center;
+    margin: 0;
+    font-size: 24px;
+    line-height: 17px;
+    letter-spacing: 0;
+    font-family: GTEestiLCDisplayRegular;
+    color: #344054
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_dashBoardTitle__eHlCV h1 {
+    font-family: GTEestiLCDisplayMedium;
+    color: #344054;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_dashBoardTitle__eHlCV h1 {
+        font-family:GTEestiLCDisplayMedium;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 17px;
+        letter-spacing: 0;
+        text-align: center
+    }
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb {
+    overflow: auto;
+    height: 56vh;
+    scroll-behavior: smooth;
+    padding-right: 40px;
+    margin-top: 27px;
+    margin-right: 21px;
+    margin-left: 48px;
+    --scrollbar-width: 8px;
+    --mask-height: 44px;
+    --mask-image-content: linear-gradient(to bottom,black var(--mask-height),black calc(100% - var(--mask-height)),transparent);
+    padding-bottom: var(--mask-height);
+    --mask-size-content: calc(100% - var(--scrollbar-width)) 100%;
+    --mask-image-scrollbar: linear-gradient(black,black);
+    --mask-size-scrollbar: var(--scrollbar-width) 100%;
+    -webkit-mask-image: var(--mask-image-content),var(--mask-image-scrollbar);
+    mask-image: var(--mask-image-content),var(--mask-image-scrollbar);
+    -webkit-mask-size: var(--mask-size-content),var(--mask-size-scrollbar);
+    mask-size: var(--mask-size-content),var(--mask-size-scrollbar);
+    -webkit-mask-position: 0 0,100% 0;
+    mask-position: 0 0,100% 0;
+    -webkit-mask-repeat: no-repeat,no-repeat;
+    mask-repeat: no-repeat,no-repeat
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb {
+        padding-right:15px;
+        margin-left: 42px;
+        margin-top: 29px;
+        height: 26rem
+    }
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb ol {
+    padding-left: 15px
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb ol {
+        padding-left:25px
+    }
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb p,.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb strong {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb::-webkit-scrollbar {
+    width: 6px
+}
+
+.T_CPopUp_t_and_c_container_login__FyIPC .T_CPopUp_content__4zEjb::-webkit-scrollbar-thumb {
+    height: 200px!important;
+    background: #bec6d5;
+    border-radius: 3px
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd {
+    padding: 81px 0 50px;
+    height: 560px;
+    width: 550px;
+    background-color: #fff
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd {
+        padding-top:46px;
+        border-radius: .5rem;
+        height: 568px;
+        width: 100%
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_header__aXtvs button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_title__mPUb_ {
+    font-size: 30px;
+    line-height: normal;
+    letter-spacing: 0;
+    font-family: GTEestiLCDisplayBold;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_title__mPUb_ {
+        font-size:25px
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_dashBoardTitle__eHlCV h1 {
+    font-family: GTEestiLCDisplayMedium;
+    color: #344054;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_dashBoardTitle__eHlCV h1 {
+        font-family:GTEestiLCDisplayMedium;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 17px;
+        letter-spacing: 0;
+        text-align: center
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb {
+    overflow: auto;
+    height: 48vh;
+    scroll-behavior: smooth;
+    padding-right: 40px;
+    margin-top: 27px;
+    margin-right: 21px;
+    margin-left: 48px;
+    --scrollbar-width: 8px;
+    --mask-height: 44px;
+    --mask-image-content: linear-gradient(to bottom,black var(--mask-height),black calc(100% - var(--mask-height)),transparent);
+    padding-bottom: var(--mask-height);
+    --mask-size-content: calc(100% - var(--scrollbar-width)) 100%;
+    --mask-image-scrollbar: linear-gradient(black,black);
+    --mask-size-scrollbar: var(--scrollbar-width) 100%;
+    -webkit-mask-image: var(--mask-image-content),var(--mask-image-scrollbar);
+    mask-image: var(--mask-image-content),var(--mask-image-scrollbar);
+    -webkit-mask-size: var(--mask-size-content),var(--mask-size-scrollbar);
+    mask-size: var(--mask-size-content),var(--mask-size-scrollbar);
+    -webkit-mask-position: 0 0,100% 0;
+    mask-position: 0 0,100% 0;
+    -webkit-mask-repeat: no-repeat,no-repeat;
+    mask-repeat: no-repeat,no-repeat
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb {
+        padding-right:15px;
+        margin-left: 42px;
+        margin-top: 29px
+    }
+}
+
+@media only screen and (max-width: 280px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb {
+        margin-bottom:3rem
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb ol {
+    padding-left: 15px
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb ol {
+        padding-left:25px
+    }
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb li,.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb p,.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb strong {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb::-webkit-scrollbar {
+    width: 6px
+}
+
+.T_CPopUp_t_and_c_container_dashboard__uvrkd .T_CPopUp_content__4zEjb::-webkit-scrollbar-thumb {
+    height: 200px!important;
+    background: #bec6d5;
+    border-radius: 3px
+}
+
+.T_CPopUp_swap_main_container__wC_oj {
+    display: flex;
+    flex-direction: column;
+    align-items: center
+}
+
+.T_CPopUp_swap_main_container__wC_oj .T_CPopUp_text__iVgbh {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 15px;
+    line-height: 16.24px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #667085;
+    padding-top: 45px;
+    padding-bottom: 16px
+}
+
+@media only screen and (max-width: 768px) {
+    .T_CPopUp_swap_main_container__wC_oj .T_CPopUp_text__iVgbh {
+        font-size:13px
+    }
+}
+
+.T_CPopUp_swap_main_container__wC_oj .T_CPopUp_sub_container__7Lo_n {
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between
+}
+
+.T_CPopUp_swap_main_container__wC_oj .T_CPopUp_sub_container__7Lo_n .T_CPopUp_btn__lnali {
+    width: 100%;
+    height: 50px;
+    background-color: #08dc7d;
+    font-size: 16px;
+    padding: 16px 1rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    margin-bottom: 7px;
+    line-height: 19px;
+    letter-spacing: 0;
+    align-items: center
+}
+
+.T_CPopUp_returnBackToBtn__uYdL9,.T_CPopUp_returnBackToBtn__uYdL9:hover {
+    cursor: pointer;
+    background: #08dc7d;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    font-family: GTEestiLCDisplayMedium;
+    text-align: center;
+    color: #344054;
+    height: 50px;
+    width: 80%;
+    margin-left: 48px;
+    text-transform: none;
+    position: absolute;
+    bottom: 50px
+}
+
+@media(max-width: 450px) {
+    .T_CPopUp_returnBackToBtn__uYdL9,.T_CPopUp_returnBackToBtn__uYdL9:hover {
+        margin-top:unset;
+        width: 77%;
+        margin-left: 43px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ {
+    margin-top: 40px
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_heading__nY6Az {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 18px;
+    color: #344054;
+    margin-bottom: 17px
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_heading__nY6Az {
+        font-size:18px;
+        margin-bottom: 20px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_summaryList__I8lXO {
+    margin-bottom: 30px
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_summaryList__I8lXO {
+        margin-bottom:28px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_summaryList__I8lXO .SwapSimOrderSummary_simSwapSideHead__g_GAn {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18.56px;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_summaryList__I8lXO .SwapSimOrderSummary_simSwapSideHead__g_GAn {
+        font-size:14px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_summaryList__I8lXO .SwapSimOrderSummary_amount__G8T_x {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 18.56px;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_summaryList__I8lXO .SwapSimOrderSummary_amount__G8T_x {
+        font-size:21px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_orderSumtext__YJmht {
+    display: flex;
+    align-items: flex-start;
+    background: #fffae2;
+    padding: 16px 110px 18px 18px;
+    gap: 11px
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_orderSumtext__YJmht {
+        padding:14px 7px 18px 10px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_orderSumtext__YJmht p {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    color: #667085
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_orderSumtext__YJmht p {
+        font-size:12px;
+        font-weight: 400;
+        line-height: 13.92px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_button__99uRx {
+    width: 100%;
+    height: 50px;
+    background: #bec6d5;
+    border-radius: 4px;
+    box-shadow: none;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #667085;
+    margin-top: 30px;
+    text-transform: none
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner__v_sl_ .SwapSimOrderSummary_button__99uRx {
+        font-size:14px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner_order_Summary__hrKvI {
+    min-width: 757px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 4px rgba(0,0,0,.15);
+    padding: 40px 100px 74px
+}
+
+@media only screen and (max-width: 768px) {
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner_order_Summary__hrKvI {
+        padding:15px 18px 25px 21px;
+        box-shadow: 0 0 10px 0 rgba(52,64,84,.2);
+        border-radius: 4px 4px 0 0;
+        background-color: ffffff;
+        min-width: auto
+    }
+
+    .SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner_order_Summary__hrKvI .SwapSimOrderSummary_simswap_backbutton_mobile__6bIXZ .SwapSimOrderSummary_imageIcon__295L5 {
+        margin-top: 15px;
+        margin-bottom: 15.5px
+    }
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner_order_Summary__hrKvI .SwapSimOrderSummary_simswap_backbutton__g1ETe {
+    position: relative
+}
+
+.SwapSimOrderSummary_sim_swap_container_order_summary__K4p4N .SwapSimOrderSummary_simswap_conatiner_order_Summary__hrKvI .SwapSimOrderSummary_simswap_backbutton__g1ETe .SwapSimOrderSummary_imageIcon__295L5 {
+    position: absolute;
+    left: -2.7rem;
+    top: 0;
+    cursor: pointer
+}
+
+.SaveCard_subHead__ignyz {
+    color: #878787;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 17px;
+    margin-bottom: 12px;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.SaveCard_radioButton__oYqf5 {
+    width: 20px;
+    height: 20px
+}
+
+.SaveCard_enterAddressText__pGvzp {
+    font-size: 1rem;
+    color: #2c68d8;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 18.56px;
+    margin-top: 8px;
+    cursor: pointer
+}
+
+.SaveCard_priceFree__qpM7e {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    width: 46px;
+    height: 24px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #344054;
+    background-color: #a8f9d4
+}
+
+.SaveCard_price2__WVaw1 {
+    color: #667085
+}
+
+.SaveCard_label1__x1LBf,.SaveCard_price2__WVaw1 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 16px
+}
+
+.SaveCard_label1__x1LBf {
+    color: #344054
+}
+
+.SaveCard_label2__i88tE {
+    font-size: 1rem;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 16px;
+    color: #667085
+}
+
+.SaveCard_formContainer__dR314 {
+    background-color: #fff;
+    width: 100%;
+    padding: 0;
+    padding-top: 20px!important
+}
+
+@media only screen and (max-width: 768px) {
+    .SaveCard_formContainer__dR314 {
+        width:100%
+    }
+}
+
+@media(max-width: 300px) {
+    .SaveCard_formContainer__dR314 {
+        width:280px
+    }
+}
+
+.SaveCard_formContainer__dR314 .SaveCard_textHead__2i05P {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 17px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium
+}
+
+.SaveCard_formContainer__dR314 .SaveCard_autRenewMain__6mhkF {
+    border: 1px solid #eaeaea;
+    border-radius: 4px;
+    padding: 12px 34px 12px 16px;
+    margin-top: 10px;
+    background-color: #fffae2
+}
+
+.SaveCard_formContainer__dR314 .SaveCard_autRenewMain__6mhkF .SaveCard_payAuto__bovFW {
+    color: #344054;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.SaveCard_formContainer__dR314 .SaveCard_autRenewMain__6mhkF .SaveCard_method__ARwIN {
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.SaveCard_formContainer__dR314 .SaveCard_paymentIcon__FN2q_ {
+    width: 34px
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_header__sJkAN button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+@media only screen and (max-width: 768px) {
+    .SaveCard_paymentWrapper__2hlcb .SaveCard_header__sJkAN button {
+        right:0
+    }
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_plan_header__jT5VI {
+    width: 100%;
+    margin: 10px
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_plan_header__jT5VI .SaveCard_heading__QHOcr {
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R {
+    padding: 0 50px 30px;
+    height: 80vh;
+    overflow-y: auto
+}
+
+@media only screen and (max-width: 768px) {
+    .SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R {
+        padding:15px
+    }
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R h3 {
+        margin-top:1rem
+    }
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R .SaveCard_button__juwv4 {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #08dc7d;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%;
+    margin: 20px 0
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R .SaveCard_button__juwv4:disabled {
+    background-color: #bec6d5;
+    color: #667085
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R .MuiInputLabel-root,.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R #selectTextField,.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R #selectTextField .MuiGrid-item,.SaveCard_paymentWrapper__2hlcb .SaveCard_content__XFu7R #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayByAdyen_subHead__WnlQX {
+    color: #878787;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 17px;
+    margin-bottom: 12px;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_radioButton__K_4wu {
+    width: 20px;
+    height: 20px
+}
+
+.PayByAdyen_enterAddressText__ynUNf {
+    font-size: 1rem;
+    color: #2c68d8;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 18.56px;
+    margin-top: 8px;
+    cursor: pointer
+}
+
+.PayByAdyen_savedCardErrorWrapper__Q69Kc {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background-color: #fbeeee;
+    height: 62px;
+    padding-left: 12px;
+    border-radius: 5px
+}
+
+.PayByAdyen_savedCardErrorWrapper__Q69Kc div {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #344054
+}
+
+.PayByAdyen_priceFree__zv_Yt {
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    width: 46px;
+    height: 24px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #344054;
+    background-color: #a8f9d4
+}
+
+.PayByAdyen_price2__AxwGu {
+    color: #667085
+}
+
+.PayByAdyen_label1__JpUoZ,.PayByAdyen_price2__AxwGu {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 16px
+}
+
+.PayByAdyen_label1__JpUoZ {
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_label1__JpUoZ {
+        font-size:14px
+    }
+}
+
+.PayByAdyen_paypalInfoText__yhsg0 {
+    word-break: break-all
+}
+
+.PayByAdyen_label2__BHReI {
+    font-size: 1rem;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 16px;
+    color: #667085
+}
+
+.PayByAdyen_autoTopupformContainer__186ba {
+    background-color: #fff;
+    padding: 0 68px 28px;
+    width: 680px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_autoTopupformContainer__186ba {
+        width:100%;
+        padding: 0 20px 10px
+    }
+}
+
+@media(max-width: 300px) {
+    .PayByAdyen_autoTopupformContainer__186ba {
+        width:280px
+    }
+}
+
+.PayByAdyen_autoTopupformContainer__186ba .PayByAdyen_main_container__RNFbA {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: -webkit-fill-available
+}
+
+.PayByAdyen_autoTopupformContainer__186ba .PayByAdyen_viewDetail__Pmb7n {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayByAdyen_autoTopupformContainer__186ba .PayByAdyen_checkBoxContainer__q8gdm {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085
+}
+
+.PayByAdyen_fullWidth__sQ743 {
+    width: 100%
+}
+
+.PayByAdyen_formContainer__NAlXg,.PayByAdyen_formContainer_confirmed__A_jOV {
+    background-color: #fbfbfd;
+    padding: 32px 68px 28px;
+    width: 681px
+}
+
+.PayByAdyen_formContainer_confirmed__A_jOV {
+    background-color: #fff
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_formContainer__NAlXg,.PayByAdyen_formContainer_confirmed__A_jOV {
+        width:100%;
+        padding: 32px 20px 11px
+    }
+}
+
+@media(max-width: 350px) {
+    .PayByAdyen_formContainer__NAlXg,.PayByAdyen_formContainer_confirmed__A_jOV {
+        width:280px;
+        padding: 20px 25px 32px 21px
+    }
+}
+
+.PayByAdyen_formContainer__NAlXg [class*=payment_options],.PayByAdyen_formContainer_confirmed__A_jOV [class*=payment_options] {
+    margin-top: 0;
+    width: 100%;
+    gap: 12px;
+    position: relative
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_formContainer__NAlXg [class*=payment_options],.PayByAdyen_formContainer_confirmed__A_jOV [class*=payment_options] {
+        gap:10px
+    }
+}
+
+.PayByAdyen_formContainer__NAlXg [class*=adyen_payment_options],.PayByAdyen_formContainer_confirmed__A_jOV [class*=adyen_payment_options] {
+    margin-top: 0;
+    width: 100%;
+    justify-content: left;
+    gap: 12px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_formContainer__NAlXg [class*=adyen_payment_options],.PayByAdyen_formContainer_confirmed__A_jOV [class*=adyen_payment_options] {
+        padding:12px
+    }
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_textHead__132ZX,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_textHead__132ZX {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 17px;
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_textHead__132ZX img,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_textHead__132ZX img {
+    cursor: pointer;
+    width: 20px;
+    height: 20px
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_flex_row__fzcHh,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_flex_row__fzcHh {
+    display: flex;
+    justify-content: space-between
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_textVerify__rjvWx,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_textVerify__rjvWx {
+    font-size: 14px;
+    font-family: GTEestiLCDisplayRegular;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-align: right;
+    color: #667085
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_textVerify__rjvWx span,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_textVerify__rjvWx span {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_btn_wrp__DSohn,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_btn_wrp__DSohn {
+    justify-content: end
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_btn__fgpNq,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_btn__fgpNq {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #2c68d8;
+    font-family: GTEestiLCDisplayRegular;
+    text-align: end;
+    padding-top: 0;
+    align-items: center;
+    display: flex;
+    gap: 8px
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_btn__fgpNq .PayByAdyen_paymentTitle__2DYYB,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_btn__fgpNq .PayByAdyen_paymentTitle__2DYYB {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    text-align: end;
+    font-weight: 400;
+    padding-top: 0;
+    align-items: center;
+    display: flex
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_btn__fgpNq .PayByAdyen_paymentSubtitle__h0qCz,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_btn__fgpNq .PayByAdyen_paymentSubtitle__h0qCz {
+    margin-top: 2px;
+    font-size: .7rem;
+    font-size: .75rem;
+    line-height: .87rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayLight
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H {
+    padding: 1rem;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 50px;
+    background-color: #2c68d8;
+    color: #fff
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_paymentIcon__OJHa1,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_paymentIcon__OJHa1 {
+    width: 34px
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_label1__JpUoZ,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_label1__JpUoZ {
+    color: #fff;
+    font-size: 1rem;
+    font-family: GTEestiLCDisplayRegular;
+    font-weight: 400;
+    line-height: 16px
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_text___uCj_,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_text___uCj_ {
+    color: #fff;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: right;
+    min-width: 60%
+}
+
+@media(max-width: 576px) {
+    .PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J {
+        min-width:45%
+    }
+}
+
+@media(max-width: 420px) {
+    .PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J {
+        min-width:32.5%
+    }
+}
+
+@media(max-width: 360px) {
+    .PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J {
+        min-width:22.5%
+    }
+}
+
+@media(max-width: 270px) {
+    .PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H .PayByAdyen_selected_currentbalance_container__k2P6J {
+        min-width:45.5%
+    }
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H [class*=css-1figwys-MuiTypography-root],.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxHeader__ZBg1H [class*=css-1figwys-MuiTypography-root] {
+    text-align: right;
+    line-height: 16px
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL {
+    width: 100%;
+    border: 1px solid #dfe0f8;
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL .MuiFormControl-root,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL .MuiFormControl-root {
+    width: 100%;
+    margin: 0
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL .MuiOutlinedInput-notchedOutline,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL .MuiOutlinedInput-notchedOutline {
+    border: 0
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL input,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL input {
+    padding: 8px 15px
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL .PayByAdyen_cvv__EuXR7,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_wrapper__15aW7 .PayByAdyen_boxBody__XptZL .PayByAdyen_cvv__EuXR7 {
+    font-size: .75rem;
+    line-height: .87rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_autoRenewTxt__tMA5u,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_autoRenewTxt__tMA5u {
+    margin-top: 12px;
+    padding: 16px;
+    border-radius: 4px;
+    border: 1px solid #eaeaea
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_autoRenewTxt__tMA5u .PayByAdyen_autRenewMain__0ejzD p .PayByAdyen_method__tLPB2,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_autoRenewTxt__tMA5u .PayByAdyen_autRenewMain__0ejzD p .PayByAdyen_method__tLPB2 {
+    color: #b5bed1;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_autoRenewTxtHide__xsday,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_autoRenewTxtHide__xsday {
+    display: none
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_autRenewMainForPaypal__ke7aO,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_autRenewMainForPaypal__ke7aO {
+    border: 1px solid #eaeaea;
+    border-radius: 4px;
+    padding: 12px 34px 12px 16px;
+    background-color: #fffae2
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_autRenewMainForPaypal__ke7aO .PayByAdyen_payAuto___2r0_,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_autRenewMainForPaypal__ke7aO .PayByAdyen_payAuto___2r0_ {
+    color: #344054;
+    font-family: GTEestiLCDisplayBold;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0
+}
+
+.PayByAdyen_formContainer__NAlXg .PayByAdyen_autRenewMainForPaypal__ke7aO .PayByAdyen_method__tLPB2,.PayByAdyen_formContainer_confirmed__A_jOV .PayByAdyen_autRenewMainForPaypal__ke7aO .PayByAdyen_method__tLPB2 {
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.24px;
+    letter-spacing: 0
+}
+
+.PayByAdyen_labelStyle__KpbXY {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_labelStyle__KpbXY .PayByAdyen_nestedSpan__3vKJl {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_header__fVuqw button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_header__fVuqw button {
+        right:0;
+        position: absolute;
+        right: 20px;
+        top: -35px;
+        z-index: 1
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_pointer__x74sJ {
+    cursor: pointer
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_plan_header__smoqq {
+    width: 100%
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_plan_header__smoqq .PayByAdyen_heading__7PZug {
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 16px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_plan_header__smoqq .PayByAdyen_auto_top_up_heading__kuwvB {
+    margin: 42px 0 23px;
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_dashboardCard__dhnAS {
+    width: 100%;
+    padding: 80px 148px 20px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_dashboardCard__dhnAS {
+        padding:50px 68px 0
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_dashboardCard__dhnAS .PayByAdyen_heading__7PZug {
+    font-size: 1.5rem;
+    line-height: 1.758rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_dashboardCard__dhnAS .PayByAdyen_auto_top_up_heading__kuwvB {
+    margin: 42px 0 23px;
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_topup_center__WDHm9 {
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_topup_center__WDHm9>div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_topup_center__WDHm9 .PayByAdyen_successText__9sIrx {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE {
+    padding: 10% 18% 0;
+    width: 100%;
+    color: #667085
+}
+
+@media(max-width: 300px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE {
+        padding:10% 18px 0
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_heading__7PZug {
+    font-family: GTEestiLCDisplayThin;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085;
+    margin-bottom: 18px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section__rZ2CN {
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section__rZ2CN .PayByAdyen_row__LB07X {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 14px 0
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section__rZ2CN .PayByAdyen_right_col__K43Qv {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 125px;
+    justify-content: space-between
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section2__hbL8O {
+    margin-top: 12%;
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section2__hbL8O .PayByAdyen_button__QRQeh {
+    height: 50px;
+    background: #08dc7d;
+    border-radius: 4px;
+    box-shadow: none;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    margin-top: 16px;
+    text-transform: none;
+    margin-bottom: 60px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_saveThisCard__JtGnV {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    text-align: left;
+    color: #667085;
+    margin-bottom: 5px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ {
+    overflow-y: auto;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ {
+        padding:0
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ h3 {
+        margin-top:1rem
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_button__QRQeh {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #f5f5f7;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_button__QRQeh:disabled {
+    background: #ddd;
+    border: 1px solid #ddd;
+    color: #344054;
+    opacity: 1
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_button__QRQeh {
+        color:#344054
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .MuiInputLabel-root,.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ #selectTextField,.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ #selectTextField .MuiGrid-item,.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ button+p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ button+p span {
+    font-size: .938rem;
+    line-height: 1.099rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium;
+    margin: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ button+p span {
+        font-size:.813rem;
+        line-height: .952rem;
+        color: #667085
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ button+p img {
+    margin-left: 5px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_recievEmailStyle__I5ivW {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_recievEmailStyle__I5ivW .PayByAdyen_nestedSpan__3vKJl {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_anchorStyle__J3kpB {
+    color: #2c68d8;
+    cursor: pointer;
+    margin-left: 10px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_title__kF1UH {
+    font-size: 30px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-bottom: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_title__kF1UH {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_subTitle__zWi5S {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    margin-bottom: 40px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_saveCard__nhHlM {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #667085
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_viewCard__3TRX8 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_content__8PjU_ .PayByAdyen_viewCard__3TRX8 {
+        font-size:17px
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv {
+    padding: 0 50px 30px;
+    height: 66vh;
+    overflow-y: auto
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv {
+        padding:0 20px 15px;
+        height: 550px
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv h3 {
+        margin-top:1rem
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_button__QRQeh {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #08dc7d;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_button__QRQeh:disabled {
+    background-color: #bec6d5;
+    color: #667085
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .MuiInputLabel-root,.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv #selectTextField,.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv #selectTextField .MuiGrid-item,.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv button+p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv button+p span {
+    font-size: .938rem;
+    line-height: 1.099rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium;
+    margin: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv button+p span {
+        font-size:.813rem;
+        line-height: .952rem;
+        color: #667085
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv button+p img {
+    margin-left: 5px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_recievEmailStyle__I5ivW {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_recievEmailStyle__I5ivW .PayByAdyen_nestedSpan__3vKJl {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_anchorStyle__J3kpB {
+    color: #2c68d8;
+    cursor: pointer;
+    margin-left: 10px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_title__kF1UH {
+    font-size: 30px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-top: 40px;
+    margin-bottom: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_title__kF1UH {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_subTitle__zWi5S {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    margin-bottom: 40px
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_saveCard__nhHlM {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #667085
+}
+
+.PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_viewCard__3TRX8 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #2c68d8;
+    cursor: pointer
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_paymentWrapper__EBAza .PayByAdyen_contentDashBoard__Ilztv .PayByAdyen_viewCard__3TRX8 {
+        font-size:17px
+    }
+}
+
+.PayByAdyen_heading__7PZug p {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 8.3px
+}
+
+.PayByAdyen_heading__7PZug p img:first-child {
+    margin-left: 10px
+}
+
+.PayByAdyen_headingUpdateCard__lDJ20 p {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: GTEestiLCDisplayRegular;
+    margin-top: 19.5px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_headingUpdateCard__lDJ20 p {
+        margin-top:16px
+    }
+}
+
+.PayByAdyen_headingUpdateCard__lDJ20 p img:first-child {
+    margin-left: 10px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF {
+    max-width: 680px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_header__fVuqw button {
+    position: absolute;
+    right: 1.25rem;
+    top: -2.188rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_header__fVuqw button {
+        right:0
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_pointer__x74sJ {
+    cursor: pointer
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_plan_header__smoqq {
+    width: 100%;
+    margin: 10px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_plan_header__smoqq .PayByAdyen_auto_top_up_heading__kuwvB,.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_plan_header__smoqq .PayByAdyen_heading__7PZug {
+    font-size: 1.375rem;
+    line-height: 2.52rem;
+    color: #344054;
+    font-family: GTEestiLCDisplayRegular;
+    letter-spacing: -.02em;
+    text-align: center
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_plan_header__smoqq .PayByAdyen_auto_top_up_heading__kuwvB {
+    margin: 42px 0 23px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_topup_center__WDHm9 {
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_topup_center__WDHm9>div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_topup_center__WDHm9 .PayByAdyen_successText__9sIrx {
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE {
+    padding: 10% 18% 0;
+    width: 100%;
+    color: #667085
+}
+
+@media(max-width: 300px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE {
+        padding:10% 18px 0
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_heading__7PZug {
+    font-family: GTEestiLCDisplayThin;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #667085;
+    margin-bottom: 18px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section__rZ2CN {
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section__rZ2CN .PayByAdyen_row__LB07X {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 14px 0
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section__rZ2CN .PayByAdyen_right_col__K43Qv {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 125px;
+    justify-content: space-between
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section2__hbL8O {
+    margin-top: 12%;
+    display: flex;
+    flex-direction: column;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -.4079999924px;
+    text-align: left
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_auto_top_up_content__dbmwE .PayByAdyen_section2__hbL8O .PayByAdyen_button__QRQeh {
+    height: 50px;
+    background: #08dc7d;
+    border-radius: 4px;
+    box-shadow: none;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #344054;
+    margin-top: 16px;
+    text-transform: none;
+    margin-bottom: 60px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ {
+    overflow-y: auto;
+    width: 100%
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ {
+        padding:15px
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ h3 {
+        margin-top:1rem
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_button__QRQeh {
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #21254f;
+    height: 50px;
+    border-radius: 4px;
+    background-color: #08dc7d;
+    font-family: GTEestiLCDisplayRegular;
+    width: 100%;
+    margin: 20px 0
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_button__QRQeh:disabled {
+    background-color: #bec6d5;
+    color: #667085
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .MuiInputLabel-root,.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ input {
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ #selectTextField,.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ #selectTextField .MuiGrid-item,.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ #selectTextField .MuiGrid-item .MuiTextField-root {
+    width: 100%
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ button+p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ button+p span {
+    font-size: .938rem;
+    line-height: 1.099rem;
+    color: #667085;
+    font-family: GTEestiLCDisplayMedium;
+    margin: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ button+p span {
+        font-size:.813rem;
+        line-height: .952rem;
+        color: #667085
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ button+p img {
+    margin-left: 5px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_recievEmailStyle__I5ivW {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 17.4px;
+    color: #667085;
+    cursor: default;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_recievEmailStyle__I5ivW .PayByAdyen_nestedSpan__3vKJl {
+    color: #2c68d8;
+    cursor: pointer
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_anchorStyle__J3kpB {
+    color: #2c68d8;
+    cursor: pointer;
+    margin-left: 10px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_title__kF1UH {
+    font-size: 30px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-top: 40px;
+    margin-bottom: 10px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_title__kF1UH {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_title1__OwnLu {
+    font-size: 18px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054;
+    margin-top: 43px;
+    margin-bottom: 23px
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_title1__OwnLu {
+        font-size:24px;
+        margin-top: 20px
+    }
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_line__gC7Mz {
+    border-bottom: .5px solid #bec6d5;
+    width: 100%
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_subTitle__zWi5S {
+    font-family: GTEestiLCDisplayLight;
+    font-size: 1rem;
+    line-height: 1.16rem;
+    color: #344054;
+    margin-bottom: 40px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_saveCard__nhHlM {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #667085
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_content__8PjU_ .PayByAdyen_viewCard__3TRX8 {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0;
+    color: #2c68d8
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_formWrapper__8tJbq {
+    margin-top: 16px;
+    border-radius: 4px
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_formWrapper__8tJbq .PayByAdyen_formTitle__V8avS {
+    border-bottom: 1.5px solid #1996f3;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    background-color: #e8f4fe;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center
+}
+
+.PayByAdyen_banContactWrapper__v7RpF .PayByAdyen_formWrapper__8tJbq .PayByAdyen_formTitle__V8avS>span {
+    margin-left: 14px;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-align: left
+}
+
+.PayByAdyen_cvvWrapper__5Gd7C {
+    position: relative
+}
+
+.PayByAdyen_cvvWrapper__5Gd7C .PayByAdyen_bankTitle__7k53V {
+    border: 1px solid #dfe0f8;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0;
+    text-align: left;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 16px;
+    border-radius: 0 0 4px 4px
+}
+
+.PayByAdyen_cvvWrapper__5Gd7C .MuiFormControl-root {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px
+}
+
+.PayByAdyen_cvvWrapper__5Gd7C .MuiIconButton-root {
+    position: absolute;
+    right: 30px;
+    top: 10px
+}
+
+.PayByAdyen_cvvWrapper__5Gd7C .MuiInputBase-root {
+    background-color: #fff
+}
+
+.PayByAdyen_cvvWrapper__5Gd7C .MuiInputBase-root:before {
+    display: none
+}
+
+.PayByAdyen_currentbalance_container__Uqql6 {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: right
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_currentbalance_container__Uqql6 {
+        min-width:inherit;
+        margin-left: auto;
+        margin-right: 10px
+    }
+}
+
+.PayByAdyen_inSufficient_balance__g0i45 {
+    color: #ef5051;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_inSufficient_balance__g0i45 {
+        display:none
+    }
+}
+
+.PayByAdyen_inSufficient_balance_mobile__RNcHu {
+    color: #ef5051;
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal;
+    display: none
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_inSufficient_balance_mobile__RNcHu {
+        display:block
+    }
+}
+
+.PayByAdyen_currentbalance_text__edf4z {
+    color: #344054;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal
+}
+
+.PayByAdyen_currentbalance_text_disabled__xF3fn {
+    color: #bec6d5;
+    font-family: GTEestiLCDisplayMedium;
+    font-size: 18px;
+    font-style: normal;
+    line-height: normal
+}
+
+.PayByAdyen_creditBalanceSelected__U45pr {
+    background-color: #2c68d8;
+    border-radius: 4px;
+    border: 0
+}
+
+.PayByAdyen_creditBalanceSelected__U45pr .MuiGrid-item,.PayByAdyen_creditBalanceSelected__U45pr p,.PayByAdyen_creditBalanceSelected__U45pr span {
+    color: #fff
+}
+
+.PayByAdyen_infoIcon__unvG6 {
+    color: rgba(25,150,243,.5)
+}
+
+.PayByAdyen_formLabels__bGM5S {
+    gap: 12px
+}
+
+.PayByAdyen_credit_email__A6jV9 {
+    font-size: 12px;
+    color: #667085;
+    margin-bottom: 4px
+}
+
+.PayByAdyen_credit_email_address__x1v9E {
+    font-size: 16px;
+    color: #344054
+}
+
+.PayByAdyen_otherpay__eYohm {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center
+}
+
+.PayByAdyen_adyenPayIconsList__6V0th {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden
+}
+
+.PayByAdyen_adyenFirst4Icons__l1Ibi {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    position: relative;
+    cursor: pointer
+}
+
+.PayByAdyen_adyenRemainingCount__GgFNN {
+    position: relative
+}
+
+.PayByAdyen_adyenRemainingIconsList__Jj2p8 {
+    position: absolute;
+    right: 4px;
+    bottom: 40px;
+    display: flex;
+    gap: 4px;
+    background-color: #21254f;
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer
+}
+
+.PayByAdyen_adyenRemainingIconsList__Jj2p8:after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 12%;
+    margin-left: -5px;
+    border: 5px solid rgba(0,0,0,0);
+    border-top-color: #21254f
+}
+
+.PayByAdyen_adyenPayIcons__snuhu {
+    width: 24px;
+    height: 16px;
+    object-fit: contain
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_adyenPayIcons__snuhu {
+        height:auto;
+        width: 25px
+    }
+}
+
+.PayByAdyen_adyenOtherpay__Rg5xE {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: flex-end
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_adyenOtherpay__Rg5xE {
+        flex-direction:column;
+        align-items: flex-end;
+        justify-content: end;
+        gap: 8px
+    }
+}
+
+.PayByAdyen_title__kF1UH {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.PayByAdyen_pageTitle__ykTvx {
+    font-size: 16px;
+    color: #344054;
+    line-height: normal;
+    font-family: GTEestiLCDisplayBold
+}
+
+.PayByAdyen_pageContent__Betnr {
+    font-size: 14px;
+    color: #667085;
+    line-height: normal;
+    font-family: GTEestiLCDisplayRegular
+}
+
+.PayByAdyen_pageContent__Betnr>p>strong {
+    font-size: 14px;
+    color: #344054;
+    line-height: normal;
+    font-family: GTEestiLCDisplayBold
+}
+
+.PayByAdyen_updatecardDetails__dMEGa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #f5f5f7;
+    font-size: 16px;
+    font-family: GTEestiLCDisplayRegular;
+    color: #38445d
+}
+
+.PayByAdyen_idealFormTitle__1TQ5p {
+    margin-top: 24px;
+    font-size: 18px;
+    font-family: GTEestiLCDisplayMedium;
+    line-height: 35px;
+    color: #344054
+}
+
+@media only screen and (max-width: 768px) {
+    .PayByAdyen_idealFormTitle__1TQ5p {
+        font-size:18px;
+        margin-top: 20px
+    }
+}
+
+.PayByAdyen_idealFormWrapper__Wqdus {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 225px;
+    overflow: auto;
+    border: 1px solid #dfe0f8;
+    border-radius: 4px
+}
+
+.PayByAdyen_idealFormWrapper__Wqdus .PayByAdyen_list__vr9ox {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    background-color: #fafbff;
+    border-bottom: 1px solid #dfe0f8;
+    gap: 12px;
+    cursor: pointer
+}
+
+.PayByAdyen_idealFormWrapper__Wqdus .PayByAdyen_list__vr9ox p {
+    font-family: GTEestiLCDisplayRegular;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+    text-align: left
+}
+
+.PayByAdyen_idealFormWrapper__Wqdus .PayByAdyen_selected__By8jr {
+    border: 1.5px solid #1996f3;
+    background-color: #e8f4fe
+}
